@@ -1,0 +1,30 @@
+name: Update playlist
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - build_m3u.py
+      - .github/workflows/update.yml
+  schedule:
+    - cron: '15 2 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 build_m3u.py
+      - name: Commit channels.m3u
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add channels.m3u
+          if git diff --cached --quiet; then echo 'no change'; else git commit -m 'Update channels.m3u' && git push; fi
