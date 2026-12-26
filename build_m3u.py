@@ -13,6 +13,8 @@ LABEL = {"top-news": "Top News", "religious": "Religious", "kids": "Kids", "spor
 # Known wrong language tags in the Famelack data: nanoid -> real audio languages.
 LANG_FIX = {"0lVBw32w9JPjcN": ["urd"]}  # Cartoon Network (PK) plays Urdu audio
 
+DROP_ENGLISH = {"IN", "PK", "BD", "LK", "NP", "BT", "MV", "TH", "ID", "VN", "MY", "KH", "LA", "MM"}
+
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -55,6 +57,10 @@ def main():
         fix = LANG_FIX.get(x["nanoid"])
         if fix:
             codes = fix
+        # Local channels in these countries are often tagged English next to their
+        # real local language, but they play local audio. Drop the English tag.
+        elif "eng" in codes and len(codes) > 1 and (x.get("country") or "").upper() in DROP_ENGLISH:
+            codes = [c for c in codes if c != "eng"]
         for code in codes:
             name = (lang_meta.get(code) or {}).get("name") or code
             if name not in langs:
