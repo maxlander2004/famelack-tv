@@ -22,6 +22,11 @@ def label(c):
 
 def main():
     all_items = get(f"{ROOT}/categories/all.json")
+    try:
+        lang_meta = get(f"{ROOT}/languages_metadata.json")
+    except Exception as e:
+        print("no languages metadata", e)
+        lang_meta = {}
     cats_of = {}
     for c in CATS:
         try:
@@ -41,7 +46,12 @@ def main():
         cs = cats_of.get(x["nanoid"], [])
         picked = next((c for c in PRIORITY if c in cs), None)
         group = label(picked) if picked else "Other"
-        rows.append({"id": x["nanoid"], "name": x["name"].strip(), "country": (x.get("country") or "").upper(), "group": group, "streams": streams})
+        langs = []
+        for code in x.get("languages") or []:
+            name = (lang_meta.get(code) or {}).get("name") or code
+            if name not in langs:
+                langs.append(name)
+        rows.append({"id": x["nanoid"], "name": x["name"].strip(), "country": (x.get("country") or "").upper(), "group": group, "langs": langs, "streams": streams})
 
     dup = Counter((r["name"], r["group"]) for r in rows)
     for r in rows:
@@ -53,7 +63,8 @@ def main():
 
     out = ["#EXTM3U"]
     for r in rows:
-        out.append(f'#EXTINF:-1 tvg-id="{r["id"]}" tvg-country="{r["country"]}" group-title="{r["group"]}",{r["name"]}')
+        lang = ";".join(r["langs"])
+        out.append(f'#EXTINF:-1 tvg-id="{r["id"]}" tvg-country="{r["country"]}" tvg-language="{lang}" group-title="{r["group"]}",{r["name"]}')
         out.append(r["streams"][0])
     open("channels.m3u", "w", encoding="utf-8").write("\n".join(out) + "\n")
     print("channels", len(rows), "lines", len(out))
