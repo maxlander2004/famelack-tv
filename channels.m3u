@@ -55,7 +55,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 tvg-id="hHP7RghMB1V7G5" tvg-country="US" tvg-language="English" group-title="Kids",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="0lVBw32w9JPjcN" tvg-country="PK" tvg-language="English;Urdu" group-title="Kids",Cartoon Network
+#EXTINF:-1 tvg-id="0lVBw32w9JPjcN" tvg-country="PK" tvg-language="Urdu" group-title="Kids",Cartoon Network
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 #EXTINF:-1 tvg-id="Z2RG0xDeG0qYnE" tvg-country="US" tvg-language="English;Spanish" group-title="Kids",Cartoon Network East
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
