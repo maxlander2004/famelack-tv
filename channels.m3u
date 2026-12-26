@@ -367,7 +367,7 @@ https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
 https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 #EXTINF:-1 tvg-id="j7JCn0NTCmpkYu" tvg-country="CM" tvg-language="French" group-title="Sports",CRTV Sports and Entertainment
 https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
-#EXTINF:-1 tvg-id="cRWaAoFcT7OCt9" tvg-country="IN" tvg-language="Bengali;Bhojpuri;English;Hindi;Kannada;Tamil;Telugu" group-title="Sports",DD Sports
+#EXTINF:-1 tvg-id="cRWaAoFcT7OCt9" tvg-country="IN" tvg-language="Bengali;Bhojpuri;Hindi;Kannada;Tamil;Telugu" group-title="Sports",DD Sports
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="uqY1lmyz1EQJF2" tvg-country="VN" tvg-language="Vietnamese" group-title="Sports",Dong Nai TV 2
 https://freem3u.xyz/api/live/play.m3u8?vid=255
@@ -1383,7 +1383,7 @@ https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
 #EXTINF:-1 tvg-id="xRdS9nEdjOnZuQ" tvg-country="IN" tvg-language="Marathi" group-title="News",ABP Majha
 https://yupprestreamliveus.akamaized.net/vglive-sk-355289/majha/master.m3u8
-#EXTINF:-1 tvg-id="t1fm6QmRi5EiUX" tvg-country="IN" tvg-language="English;Hindi" group-title="News",ABP News
+#EXTINF:-1 tvg-id="t1fm6QmRi5EiUX" tvg-country="IN" tvg-language="Hindi" group-title="News",ABP News
 https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
 #EXTINF:-1 tvg-id="Cslh94Zn7qswDp" tvg-country="IN" tvg-language="Punjabi" group-title="News",ABP Sanjha
 https://mumt04.tangotv.in/m18aqlK4ABPSANJHA/index.m3u8
@@ -1585,7 +1585,7 @@ https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&sta
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
 #EXTINF:-1 tvg-id="Wcb7TBAbBXeWFR" tvg-country="IN" tvg-language="Hindi" group-title="News",Bharat AtoZ
 https://live.ekamraott.com/4tv/bharata2z/index.m3u8
-#EXTINF:-1 tvg-id="LFhjRkg5yR0Etl" tvg-country="IN" tvg-language="English;Urdu" group-title="News",Bharat Express
+#EXTINF:-1 tvg-id="LFhjRkg5yR0Etl" tvg-country="IN" tvg-language="Urdu" group-title="News",Bharat Express
 https://stream.ottlive.co.in/bharatexpress/index.m3u8
 #EXTINF:-1 tvg-id="X8kUZ92ot89V78" tvg-country="IN" tvg-language="Hindi" group-title="News",Bharat Samachar
 https://d1msejlow1t3l4.cloudfront.net/fta/bharatsamachar/playlist.m3u8
@@ -1745,7 +1745,7 @@ https://d5channel.akamaized.net/D5Channel/master.m3u8
 https://hls.dabangasudan.org/hls/stream.m3u8
 #EXTINF:-1 tvg-id="EhmP4h6MFIYZrk" tvg-country="IN" tvg-language="Punjabi" group-title="News",Daily Post TV
 https://stream.ottlive.co.in/dailypost/index.m3u8
-#EXTINF:-1 tvg-id="WpcybxbE1ymavG" tvg-country="IN" tvg-language="English;Mizo" group-title="News",DD Mizoram
+#EXTINF:-1 tvg-id="WpcybxbE1ymavG" tvg-country="IN" tvg-language="Mizo" group-title="News",DD Mizoram
 https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
 #EXTINF:-1 tvg-id="fjRA1HpOGvyZgk" tvg-country="IN" tvg-language="Hindi" group-title="News",DD News
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
@@ -2247,7 +2247,7 @@ https://stream.ottlive.co.in/newstamil/index.m3u8
 https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
 #EXTINF:-1 tvg-id="ckulPa2dGBuJLP" tvg-country="TH" tvg-language="Thai" group-title="News",News1
 https://live-us1.thaimomo.com/live-as/chnews1-2/playlist.m3u8
-#EXTINF:-1 tvg-id="lg9mwS6DdfJvLr" tvg-country="IN" tvg-language="Assamese;English" group-title="News",News18 Assam North-East
+#EXTINF:-1 tvg-id="lg9mwS6DdfJvLr" tvg-country="IN" tvg-language="Assamese" group-title="News",News18 Assam North-East
 https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="f56sHcBS6R6rIH" tvg-country="IN" tvg-language="Bengali" group-title="News",News18 Bangla
 https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
@@ -2309,7 +2309,7 @@ https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8
 https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="4hISVyUvSKd79p" tvg-country="CR" tvg-language="Spanish" group-title="News",Norte Informativo TV
 https://videohd.live:19360/8076/8076.m3u8
-#EXTINF:-1 tvg-id="xDkmitqKfm7EAR" tvg-country="IN" tvg-language="English;Hindi" group-title="News",Northeast Live
+#EXTINF:-1 tvg-id="xDkmitqKfm7EAR" tvg-country="IN" tvg-language="Hindi" group-title="News",Northeast Live
 https://mumt01.tangotv.in/O5aw8Zn3NORTHEASTLIVE/index.m3u8
 #EXTINF:-1 tvg-id="d383e3NpcXjFRr" tvg-country="DO" tvg-language="Spanish" group-title="News",Noticias 16
 https://edge.essastream.com/noticias16/playlist.m3u8
@@ -2405,7 +2405,7 @@ https://stream.protv.md/live/sursa-1/index.m3u8
 https://pro.free.hr:3887/live/pronewslive.m3u8
 #EXTINF:-1 tvg-id="4h6cMZ9oIjvfDv" tvg-country="RO" tvg-language="Romanian" group-title="News",PROTV News
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8
-#EXTINF:-1 tvg-id="B8IEss7YndOSBr" tvg-country="IN" tvg-language="English;Goan Konkani" group-title="News",Prudent Media
+#EXTINF:-1 tvg-id="B8IEss7YndOSBr" tvg-country="IN" tvg-language="Goan Konkani" group-title="News",Prudent Media
 https://prudentmcdn.rixcast.com/prudentm.m3u8
 #EXTINF:-1 tvg-id="eg1gONSWrKSqw4" tvg-country="MX" tvg-language="Spanish" group-title="News",PSN
 https://srspsn.live/live/livestream.m3u8
@@ -2833,7 +2833,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9856
 https://lds-timeline-plex.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="mlcGRJO5HKODge" tvg-country="US" tvg-language="Spanish" group-title="Documentary",History Latin America Panregional
 https://cdnbarinas.tvzamora.com/history/index.m3u8
-#EXTINF:-1 tvg-id="IweKaw5SjiSSz1" tvg-country="IN" tvg-language="English;Hindi;Tamil;Telugu" group-title="Documentary",History TV18
+#EXTINF:-1 tvg-id="IweKaw5SjiSSz1" tvg-country="IN" tvg-language="Hindi;Tamil;Telugu" group-title="Documentary",History TV18
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="slEajb8UgnTx3L" tvg-country="FR" tvg-language="French" group-title="Documentary",Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
@@ -3179,7 +3179,7 @@ https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
 #EXTINF:-1 tvg-id="ZIW6JObjbTmBLX" tvg-country="PK" tvg-language="English" group-title="Music",Jalwa TV
 https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
-#EXTINF:-1 tvg-id="keDnMBwKoBk3De" tvg-country="PK" tvg-language="English;Urdu" group-title="Music",JooMusic
+#EXTINF:-1 tvg-id="keDnMBwKoBk3De" tvg-country="PK" tvg-language="Urdu" group-title="Music",JooMusic
 https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="u6ZkGLLqixazm2" tvg-country="JO" tvg-language="Arabic" group-title="Music",Jordan Songs
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
@@ -4743,7 +4743,7 @@ https://itnhls.wns.live/hls/stream.m3u8
 https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 #EXTINF:-1 tvg-id="YYX03S5xOVCpAS" tvg-country="HR" tvg-language="Croatian" group-title="Entertainment",TV Nova
 https://stream.agatin.hr:3727/live/tvnovalive.m3u8
-#EXTINF:-1 tvg-id="zoKJMDHzQaixA6" tvg-country="NP" tvg-language="English;Maithili;Nepali" group-title="Entertainment",TV Today Janakpur
+#EXTINF:-1 tvg-id="zoKJMDHzQaixA6" tvg-country="NP" tvg-language="Maithili;Nepali" group-title="Entertainment",TV Today Janakpur
 https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
 #EXTINF:-1 tvg-id="g2SbVNfLdhZo2E" tvg-country="BR" tvg-language="Portuguese" group-title="Entertainment",TV+Pet
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
@@ -4853,7 +4853,7 @@ https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
 #EXTINF:-1 tvg-id="8KkzMzj0gbrJEI" tvg-country="RU" tvg-language="Russian" group-title="Other",360°
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
-#EXTINF:-1 tvg-id="9hKNWF9xXo3HVH" tvg-country="TH" tvg-language="English;Thai" group-title="Other",3HD
+#EXTINF:-1 tvg-id="9hKNWF9xXo3HVH" tvg-country="TH" tvg-language="Thai" group-title="Other",3HD
 https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
 #EXTINF:-1 tvg-id="lEFAH9ZvqddODv" tvg-country="DE" tvg-language="German" group-title="Other",3sat
 https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8
@@ -6257,7 +6257,7 @@ https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8
 https://v2.tustreaming.cl/dchtv/index.m3u8
 #EXTINF:-1 tvg-id="AfFqS4ksrh8KmF" tvg-country="IN" tvg-language="Hindi" group-title="Other",DD Arun Prabha
 https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index.m3u8
-#EXTINF:-1 tvg-id="NSNMcEbhYyHcvr" tvg-country="IN" tvg-language="Assamese;English" group-title="Other",DD Assam
+#EXTINF:-1 tvg-id="NSNMcEbhYyHcvr" tvg-country="IN" tvg-language="Assamese" group-title="Other",DD Assam
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
 #EXTINF:-1 tvg-id="7rTPTBcKPdrgn5" tvg-country="IN" tvg-language="Bengali" group-title="Other",DD Bangla
 https://cdn.pishow.tv/ott/live/37/master.m3u8
@@ -6301,7 +6301,7 @@ https://cdn.pishow.tv/ott/live/22/master.m3u8
 https://cdn.pishow.tv/ott/live/1737/master.m3u8
 #EXTINF:-1 tvg-id="875rVSfAwZ6nzV" tvg-country="IN" tvg-language="Bengali" group-title="Other",DD Tripura
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
-#EXTINF:-1 tvg-id="FCckxA9xKjRmBd" tvg-country="IN" tvg-language="English;Hindi;Urdu" group-title="Other",DD Urdu
+#EXTINF:-1 tvg-id="FCckxA9xKjRmBd" tvg-country="IN" tvg-language="Hindi;Urdu" group-title="Other",DD Urdu
 https://cdn.pishow.tv/ott/live/8/master.m3u8
 #EXTINF:-1 tvg-id="Vma78Sz4exxJIg" tvg-country="IN" tvg-language="Hindi" group-title="Other",DD Uttar Pradesh
 https://cdn.pishow.tv/ott/live/36/master.m3u8
@@ -6953,7 +6953,7 @@ https://amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv/playlist.m
 https://amg00346-vizioservicesll-viziohouse-vizious-aeqnf.amagi.tv/playlist/amg00346-vizioservicesll-viziohouse-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="C38uFQgyi8ggWU" tvg-country="DE" tvg-language="German" group-title="Other",hr-fernsehen
 https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
-#EXTINF:-1 tvg-id="z8LFf1ylGL5PzW" tvg-country="IN" tvg-language="English;Hindi" group-title="Other",HSTV
+#EXTINF:-1 tvg-id="z8LFf1ylGL5PzW" tvg-country="IN" tvg-language="Hindi" group-title="Other",HSTV
 https://live.castmaxcloud.com/live/hstv.m3u8
 #EXTINF:-1 tvg-id="GE1AZgtrNGhunn" tvg-country="VN" tvg-language="Vietnamese" group-title="Other",HTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=190
@@ -7629,7 +7629,7 @@ https://tvcdn01.oktv.kz/tv/mir/index.m3u8
 https://pb-w5d3w3kisxahy.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="jhtVZGk1rHoaP8" tvg-country="AR" tvg-language="Spanish" group-title="Other",Misiones Cuatro
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
-#EXTINF:-1 tvg-id="A9wsFdDEQAIayf" tvg-country="MV" tvg-language="Dhivehi;English" group-title="Other",MMTV
+#EXTINF:-1 tvg-id="A9wsFdDEQAIayf" tvg-country="MV" tvg-language="Dhivehi" group-title="Other",MMTV
 https://sendlive.online/hls/mmtv.m3u8
 #EXTINF:-1 tvg-id="uoQs1GLoP77edf" tvg-country="CZ" tvg-language="Czech" group-title="Other",Mnau TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
@@ -7647,7 +7647,7 @@ https://3ee905090d464be5a51478fd9c642e93.mediatailor.us-east-1.amazonaws.com/v1/
 https://pb-m89wlp8flmjzf.akamaized.net/v1/aenetworks_modernmarvels_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="rJDPZS4cWYItW4" tvg-country="TR" tvg-language="Arabic" group-title="Other",Moj TV
 https://mojhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="tbxK2dQgHC237S" tvg-country="ID" tvg-language="English;Indonesian" group-title="Other",Moji
+#EXTINF:-1 tvg-id="tbxK2dQgHC237S" tvg-country="ID" tvg-language="Indonesian" group-title="Other",Moji
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 #EXTINF:-1 tvg-id="zWAnWgBppci4KB" tvg-country="MD" tvg-language="Romanian;Russian" group-title="Other",Moldova 1
 https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
@@ -8097,7 +8097,7 @@ https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="UsJXOMx0kW72JG" tvg-country="MT" tvg-language="Maltese" group-title="Other",One (MT)
 https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
-#EXTINF:-1 tvg-id="h8VnZhVFMHAfjk" tvg-country="TH" tvg-language="English;Thai" group-title="Other",One 31
+#EXTINF:-1 tvg-id="h8VnZhVFMHAfjk" tvg-country="TH" tvg-language="Thai" group-title="Other",One 31
 https://live-us1.thaimomo.com/live-as/chone-3/playlist.m3u8
 #EXTINF:-1 tvg-id="NRZMBeU73QGtG9" tvg-country="GR" tvg-language="Greek" group-title="Other",One Channel
 https://onechannel.siliconweb.com/one/stream/chunks.m3u8
@@ -9819,7 +9819,7 @@ https://dpltey7dr5q2g.cloudfront.net/TNA_Wrestling.m3u8
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
 #EXTINF:-1 tvg-id="7pnSBRXDhOjKyg" tvg-country="DO" tvg-language="Spanish" group-title="Other",TNI Canal51
 https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8
-#EXTINF:-1 tvg-id="5JqI2VGAgHJcuu" tvg-country="TH" tvg-language="English;Thai" group-title="Other",TNN16
+#EXTINF:-1 tvg-id="5JqI2VGAgHJcuu" tvg-country="TH" tvg-language="Thai" group-title="Other",TNN16
 https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
 #EXTINF:-1 tvg-id="expKtqqfQs1Jm7" tvg-country="US" tvg-language="English;Spanish" group-title="Other",TNT East
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
@@ -10571,7 +10571,7 @@ https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
 https://amg01076-amg01076c16-samsung-gb-4793.playouts.now.amagi.tv/playlist/amg01076-lightning-kcvideogameseng-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-id="KMmNwEYFDUbNSW" tvg-country="IT" tvg-language="Italian" group-title="Other",Video Mediterraneo
 https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
-#EXTINF:-1 tvg-id="ixbj5BMW5hNHQj" tvg-country="VN" tvg-language="English;Vietnamese" group-title="Other",Vietnam Today
+#EXTINF:-1 tvg-id="ixbj5BMW5hNHQj" tvg-country="VN" tvg-language="Vietnamese" group-title="Other",Vietnam Today
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
 #EXTINF:-1 tvg-id="Faz6vXopjtcUMf" tvg-country="IN" tvg-language="Hindi" group-title="Other",Vii MEDIA
 https://viimedia.akamaized.net/viimedia/master.m3u8
@@ -10631,7 +10631,7 @@ https://streaming.onnethn.com/VTV/playlist.m3u8
 https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8
 #EXTINF:-1 tvg-id="55jNFzDbCSLLQk" tvg-country="CL" tvg-language="Spanish" group-title="Other",VTV Valle de Aconcagua
 https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="caB0xQBH2m9LIA" tvg-country="VN" tvg-language="English;Vietnamese" group-title="Other",VTV1
+#EXTINF:-1 tvg-id="caB0xQBH2m9LIA" tvg-country="VN" tvg-language="Vietnamese" group-title="Other",VTV1
 https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
 #EXTINF:-1 tvg-id="xwilwG7SErS8gN" tvg-country="VN" tvg-language="Vietnamese" group-title="Other",VTV4
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
@@ -11351,9 +11351,9 @@ https://janya-digimix.akamaized.net/vglive-sk-438760/fareast/ngrp:angelfareast_a
 https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8
 #EXTINF:-1 tvg-id="FsfSE0G8OVXa73" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Angel TV India
 https://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8
-#EXTINF:-1 tvg-id="NS2mZmWMt3ZNqu" tvg-country="IN" tvg-language="English;Tamil" group-title="Religious",Angel TV Indo-China
+#EXTINF:-1 tvg-id="NS2mZmWMt3ZNqu" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Angel TV Indo-China
 https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8
-#EXTINF:-1 tvg-id="o2PfBDwt7tySj4" tvg-country="ID" tvg-language="English;Indonesian;Tamil" group-title="Religious",Angel TV Indonesia
+#EXTINF:-1 tvg-id="o2PfBDwt7tySj4" tvg-country="ID" tvg-language="Indonesian;Tamil" group-title="Religious",Angel TV Indonesia
 https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8
 #EXTINF:-1 tvg-id="ve52QQObZcRJaq" tvg-country="NP" tvg-language="Nepali" group-title="Religious",Angel TV Nepal
 https://janya-digimix.akamaized.net/vglive-sk-109639/nepali/ngrp:angelnepali_all/playlist.m3u8
@@ -11397,7 +11397,7 @@ https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u
 https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8
 #EXTINF:-1 tvg-id="TKjF9Dh5jBDraW" tvg-country="ID" tvg-language="Indonesian" group-title="Religious",Ashiil TV
 https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8
-#EXTINF:-1 tvg-id="MW4dJ69gdqJN9m" tvg-country="VN" tvg-language="English;Vietnamese" group-title="Cooking",Asian Food Network Vietnam
+#EXTINF:-1 tvg-id="MW4dJ69gdqJN9m" tvg-country="VN" tvg-language="Vietnamese" group-title="Cooking",Asian Food Network Vietnam
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1 tvg-id="d4L8PBtWXj8rtD" tvg-country="PE" tvg-language="Spanish" group-title="Culture",AsiriTV
 https://video2.lhdserver.es/asiritv/live.m3u8
@@ -11613,7 +11613,7 @@ https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/santa-paula/G0930_002/playlist.m3u8
 https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="C13YP1HXIrPBUf" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Channel Divya
 https://d2lk5u59tns74c.cloudfront.net/out/v1/40f46fa036df45ee9d28b6eda42eb27c/index.m3u8
-#EXTINF:-1 tvg-id="uXMcPHTew9graP" tvg-country="BD" tvg-language="Bengali;English" group-title="Culture",Channel S (BD)
+#EXTINF:-1 tvg-id="uXMcPHTew9graP" tvg-country="BD" tvg-language="Bengali" group-title="Culture",Channel S (BD)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="h25WUyBe4528fW" tvg-country="UK" tvg-language="Bengali;English" group-title="Culture",Channel S (UK)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
@@ -11745,7 +11745,7 @@ https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8
 https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8
 #EXTINF:-1 tvg-id="EOOHW9e8RixWCJ" tvg-country="US" tvg-language="English" group-title="Legislative",Cypress Channel 36
 https://livestream-us-east-edge-2.granicusops.com/live/cypressca/live-1-a/playlist.m3u8
-#EXTINF:-1 tvg-id="dsP2vFghVIv6Kj" tvg-country="VN" tvg-language="English;Vietnamese" group-title="Education",Da Vinci Asia Vietnam
+#EXTINF:-1 tvg-id="dsP2vFghVIv6Kj" tvg-country="VN" tvg-language="Vietnamese" group-title="Education",Da Vinci Asia Vietnam
 https://freem3u.xyz/api/live/play.m3u8?vid=214
 #EXTINF:-1 tvg-id="vd1yZSp74MjEYU" tvg-country="ID" tvg-language="Chinese" group-title="Religious",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
@@ -11817,35 +11817,35 @@ https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
 #EXTINF:-1 tvg-id="eLA4bv6WnWPRvW" tvg-country="US" tvg-language="English" group-title="Education",DKN
 https://video.oct.dc.gov/out/u/DKN.m3u8
-#EXTINF:-1 tvg-id="ZPk578ujZjTXPa" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 1
+#EXTINF:-1 tvg-id="ZPk578ujZjTXPa" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 1
 https://cdn-live.dltv.ac.th/dltv01.m3u8
-#EXTINF:-1 tvg-id="J2tWh2yACsVBKq" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 10
+#EXTINF:-1 tvg-id="J2tWh2yACsVBKq" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 10
 https://cdn-live.dltv.ac.th/dltv10.m3u8
-#EXTINF:-1 tvg-id="1UZOek5lIzCih6" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 11
+#EXTINF:-1 tvg-id="1UZOek5lIzCih6" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 11
 https://cdn-live.dltv.ac.th/dltv11.m3u8
-#EXTINF:-1 tvg-id="9tRf46L4LZNOGa" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 12
+#EXTINF:-1 tvg-id="9tRf46L4LZNOGa" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 12
 https://cdn-live.dltv.ac.th/dltv12.m3u8
-#EXTINF:-1 tvg-id="ZPUnfb9kCWJfnO" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 13
+#EXTINF:-1 tvg-id="ZPUnfb9kCWJfnO" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 13
 https://cdn-live.dltv.ac.th/dltv13.m3u8
-#EXTINF:-1 tvg-id="i5UXCyXzVkJ6Kf" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 14
+#EXTINF:-1 tvg-id="i5UXCyXzVkJ6Kf" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 14
 https://cdn-live.dltv.ac.th/dltv14.m3u8
-#EXTINF:-1 tvg-id="sfr4boA9nNaI9M" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 15
+#EXTINF:-1 tvg-id="sfr4boA9nNaI9M" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 15
 https://cdn-live.dltv.ac.th/dltv15.m3u8
-#EXTINF:-1 tvg-id="FH7NvrC8IdGbek" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 2
+#EXTINF:-1 tvg-id="FH7NvrC8IdGbek" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 2
 https://cdn-live.dltv.ac.th/dltv02.m3u8
-#EXTINF:-1 tvg-id="Z2nBboETrkSzIa" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 3
+#EXTINF:-1 tvg-id="Z2nBboETrkSzIa" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 3
 https://cdn-live.dltv.ac.th/dltv03.m3u8
-#EXTINF:-1 tvg-id="28rjnzXjPjea82" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 4
+#EXTINF:-1 tvg-id="28rjnzXjPjea82" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 4
 https://cdn-live.dltv.ac.th/dltv04.m3u8
-#EXTINF:-1 tvg-id="RfFYZpw2B1Tu6O" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 5
+#EXTINF:-1 tvg-id="RfFYZpw2B1Tu6O" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 5
 https://cdn-live.dltv.ac.th/dltv05.m3u8
-#EXTINF:-1 tvg-id="SBNkYWrTHUHlU6" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 6
+#EXTINF:-1 tvg-id="SBNkYWrTHUHlU6" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 6
 https://cdn-live.dltv.ac.th/dltv06.m3u8
-#EXTINF:-1 tvg-id="5n7uTj1v7KJgAK" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 7
+#EXTINF:-1 tvg-id="5n7uTj1v7KJgAK" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 7
 https://cdn-live.dltv.ac.th/dltv07.m3u8
-#EXTINF:-1 tvg-id="AtqNekEK9bqlpP" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 8
+#EXTINF:-1 tvg-id="AtqNekEK9bqlpP" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 8
 https://cdn-live.dltv.ac.th/dltv08.m3u8
-#EXTINF:-1 tvg-id="ReBKejReML00hL" tvg-country="TH" tvg-language="English;Thai" group-title="Education",DLTV 9
+#EXTINF:-1 tvg-id="ReBKejReML00hL" tvg-country="TH" tvg-language="Thai" group-title="Education",DLTV 9
 https://cdn-live.dltv.ac.th/dltv09.m3u8
 #EXTINF:-1 tvg-id="8IMTT46FrSh8vx" tvg-country="IT" tvg-language="English;Italian" group-title="Lifestyle",DMAX
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
@@ -12085,7 +12085,7 @@ https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c
 https://amg09501-amg09501c1-klowdtv-us-2398.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-klowdtvus/playlist.m3u8
 #EXTINF:-1 tvg-id="PsMqFqnEG1eA7B" tvg-country="US" tvg-language="English" group-title="Legislative",Government TV 16
 https://livestream.telvue.com/nashuanh3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="y7f5txzCbtS5vm" tvg-country="PK" tvg-language="English;Urdu" group-title="Religious",Grace Network
+#EXTINF:-1 tvg-id="y7f5txzCbtS5vm" tvg-country="PK" tvg-language="Urdu" group-title="Religious",Grace Network
 https://livecdn.live247stream.com/grace/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="8VqOWopKnmyvig" tvg-country="US" tvg-language="English" group-title="Religious",Greater Love TV
 https://rpn.bozztv.com/dvrfl04/itv04019/index.m3u8
@@ -12307,7 +12307,7 @@ https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8
 https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="FFMGwfrQLKJXEy" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Joy TV
 https://mumbai-edge.smartplaytv.in/JoyTV/index.m3u8
-#EXTINF:-1 tvg-id="3HS4vn9Gi1z8xM" tvg-country="IN" tvg-language="Bengali;English" group-title="Religious",JTBS Classic
+#EXTINF:-1 tvg-id="3HS4vn9Gi1z8xM" tvg-country="IN" tvg-language="Bengali" group-title="Religious",JTBS Classic
 https://jtbsclassic.dpdns.org/live.m3u8
 #EXTINF:-1 tvg-id="MdYnmsFTlP5Wem" tvg-country="MX" tvg-language="Spanish" group-title="Legislative",Justicia TV
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
@@ -12605,7 +12605,7 @@ https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sd
 https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="miOqdRnG0LrRce" tvg-country="KR" tvg-language="Korean" group-title="Education",NBS
 https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
-#EXTINF:-1 tvg-id="FWaOGPp6Dlex8v" tvg-country="IN" tvg-language="English;Hindi;Tamil" group-title="Lifestyle",NDTV Good Times
+#EXTINF:-1 tvg-id="FWaOGPp6Dlex8v" tvg-country="IN" tvg-language="Hindi;Tamil" group-title="Lifestyle",NDTV Good Times
 https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="PrbGgJSVKuINgQ" tvg-country="IN" tvg-language="English" group-title="Business",NDTV Profit
 https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
@@ -12699,7 +12699,7 @@ https://v4.proofix.ru/0mir/index.m3u8
 https://live.knou.ac.kr/knou1/live1/playlist.m3u8
 #EXTINF:-1 tvg-id="S9c0VGY1z6Bbp9" tvg-country="US" tvg-language="English" group-title="Outdoor",Outdoor America
 https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="dnAjiRdyXVXCGu" tvg-country="VN" tvg-language="English;Vietnamese" group-title="Outdoor",Outdoor Channel Vietnam
+#EXTINF:-1 tvg-id="dnAjiRdyXVXCGu" tvg-country="VN" tvg-language="Vietnamese" group-title="Outdoor",Outdoor Channel Vietnam
 https://freem3u.xyz/api/live/play.m3u8?vid=216
 #EXTINF:-1 tvg-id="P1PoD5jjT64Mum" tvg-country="US" tvg-language="English" group-title="Outdoor",Outside TV
 https://desdobebr2wri.cloudfront.net/Outside.m3u8
@@ -12947,9 +12947,9 @@ https://live.sangkemtv.com/memfs/sangkem.m3u8
 https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8
 #EXTINF:-1 tvg-id="1OpiVT5iq4hK2S" tvg-country="TT" tvg-language="English" group-title="Religious",Sankhya TV
 https://5c59fd5680a05.streamlock.net/live/_definst_/ngrp:SANKHYATV.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="02FZNtdjYpb1eU" tvg-country="IN" tvg-language="English;Hindi" group-title="Legislative",Sansad TV 1
+#EXTINF:-1 tvg-id="02FZNtdjYpb1eU" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 1
 https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8
-#EXTINF:-1 tvg-id="7uZQEY7iiyput2" tvg-country="IN" tvg-language="English;Hindi" group-title="Legislative",Sansad TV 2
+#EXTINF:-1 tvg-id="7uZQEY7iiyput2" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 2
 https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
 #EXTINF:-1 tvg-id="s3huqQ6oei8dK4" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Sanskar TV
 https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/index.m3u8
@@ -13461,7 +13461,7 @@ https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playl
 https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="UduqqsC4bcIebm" tvg-country="RU" tvg-language="Russian" group-title="Shop",Yuvelirochka
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
-#EXTINF:-1 tvg-id="zjuTbCZ7ggCZGb" tvg-country="IN" tvg-language="English;Urdu" group-title="Religious",Zainabia Channel
+#EXTINF:-1 tvg-id="zjuTbCZ7ggCZGb" tvg-country="IN" tvg-language="Urdu" group-title="Religious",Zainabia Channel
 https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
 #EXTINF:-1 tvg-id="PHOu86go0SP7H8" tvg-country="IN" tvg-language="Bengali" group-title="Religious",ZB Bhakti
 https://server.zillarbarta.com/zbbhakti/index.m3u8
