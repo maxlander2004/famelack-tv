@@ -119,6 +119,8 @@ https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ajXKejHqelybWn" tvg-country="US" tvg-language="English" group-title="Kids",Kartoon Channel!
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="0xr9dDKplwszmy" tvg-country="ID" tvg-language="Indonesian" group-title="Kids",Kids TV
+https://origin5.mediacdn.ru/live/kidstv/index.m3u8
 #EXTINF:-1 tvg-id="X98dZJpeNVSZmP" tvg-country="US" tvg-language="English" group-title="Kids",KidsFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
 #EXTINF:-1 tvg-id="0yjVBN9zD5VvoM" tvg-country="DE" tvg-language="German" group-title="Kids",KiKA
@@ -257,8 +259,6 @@ https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 tvg-id="XUYPIY4ntZdroJ" tvg-country="RO" tvg-language="Romanian" group-title="Kids",TraLaLa TV
 https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
-#EXTINF:-1 tvg-id="YCPZsdEDhEaJOB" tvg-country="TR" tvg-language="Turkish" group-title="Kids",TRT Cocuk
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="aIKbRpQHmkkXLq" tvg-country="TR" tvg-language="Turkish" group-title="Kids",TRT Diyanet Cocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="G5MvNhKDTwrAEa" tvg-country="SX" tvg-language="English;Dutch" group-title="Kids",TVCARiB Kids & Teens
@@ -365,8 +365,6 @@ https://cdn.pishow.tv/ott/live/1161/master.m3u8
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
 #EXTINF:-1 tvg-id="KGBMTUYjkdpD8D" tvg-country="US" tvg-language="English" group-title="Sports",DraftKings Network
 https://d2obyvq5go60aw.cloudfront.net/DraftKings_Network.m3u8
-#EXTINF:-1 tvg-id="N9Vd90s6QdIrZW" tvg-country="BO" tvg-language="Spanish" group-title="Sports",DT Play
-https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-id="WoJUR278oRCn3h" tvg-country="IT" tvg-language="Italian" group-title="Sports",EQUtv
 https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
 #EXTINF:-1 tvg-id="G7PrVny1yyiQQU" tvg-country="US" tvg-language="English" group-title="Sports",ESPN8 The Ocho
@@ -461,12 +459,8 @@ https://h.jcp.live.opencaster.com/play_src/index.m3u8
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-id="xkjykWauo4PT5G" tvg-country="MW" tvg-language="English;Chewa" group-title="Sports",Mpira TV
 https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
-#EXTINF:-1 tvg-id="BMZOTmAL1Mkney" tvg-country="MM" tvg-language="Burmese" group-title="Sports",MRTV Sports
-https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 tvg-id="i781he5y7cbuXf" tvg-country="UK" tvg-language="English" group-title="Sports",MUTV
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="9xUJv2oeOBDuxS" tvg-country="RO" tvg-language="Romanian" group-title="Sports",NBA AntenaPlay
-https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 #EXTINF:-1 tvg-id="RcmUVMpfqvK186" tvg-country="US" tvg-language="English" group-title="Sports",NBA TV
 https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="mgCBsRrwyHVP1v" tvg-country="US" tvg-language="English" group-title="Sports",NBC Sports NOW
@@ -554,7 +548,7 @@ https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 #EXTINF:-1 tvg-id="NNZoTrNIt96y7c" tvg-country="ZA" tvg-language="English" group-title="Sports",SportsCast Africa
 https://delivery.broadsmart-streaming.co.za/sportscast/index.m3u8
 #EXTINF:-1 tvg-id="QwsKOZxcusvvv2" tvg-country="US" tvg-language="English" group-title="Sports",SportsGrid
-https://sportsgrid-plex.amagi.tv/playlist.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SoJfGpE8xBZiUl" tvg-country="US" tvg-language="English" group-title="Sports",Stadium
 https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="FKwCdU6RG0k0cZ" tvg-country="IT" tvg-language="Italian" group-title="Sports",SuperTennis
@@ -653,8 +647,6 @@ https://av.hellasnet.tv/rst/alf/index.m3u8
 https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ndVRRmZjXvgvtL" tvg-country="CM" tvg-language="English;French" group-title="Movies",Allo Cine
 https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
-#EXTINF:-1 tvg-id="2dDtYKwPPHApXm" tvg-country="AR" tvg-language="Spanish" group-title="Movies",AlternaTV
-https://tv.alterna.ar/web/live.m3u8
 #EXTINF:-1 tvg-id="Bq8d0R1d9GuuX5" tvg-country="FR" tvg-language="English;French" group-title="Movies",AnimationVideoPhoto WebTV
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 #EXTINF:-1 tvg-id="ENIKSTZN9Rp7Os" tvg-country="RU" tvg-language="Russian" group-title="Movies",ANTENNA 2000s Movies
@@ -693,18 +685,16 @@ https://live.antenna-tv.com/novinki/index.m3u8
 https://live.antenna-tv.com/voennye/index.m3u8
 #EXTINF:-1 tvg-id="M4mxn2atI0qw1O" tvg-country="RU" tvg-language="Russian" group-title="Movies",ANTENNA Westerns
 https://live.antenna-tv.com/vesterny/index.m3u8
-#EXTINF:-1 tvg-id="GyD5jgzfEEiUYG" tvg-country="PH" tvg-language="Tagalog" group-title="Movies",Asia Flix TV
-https://asiaflixtvph.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="0Bptv7gXH41ycp" tvg-country="IN" tvg-language="Malayalam" group-title="Movies",Asianet Cinema
 https://d2de7cj2i2iwkc.cloudfront.net/asianet/master.m3u8
 #EXTINF:-1 tvg-id="qS9h25t8tf42wr" tvg-country="GT" tvg-language="Spanish" group-title="Movies",Aurora Media Films
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1 tvg-id="ejCFWcW34VR0uG" tvg-country="SG" tvg-language="English" group-title="Movies",AXN Asia Singapore
 https://live.msnetworks.net/axn/master.m3u8
+#EXTINF:-1 tvg-id="tlbQUPJ9djM9AV" tvg-country="US" tvg-language="Spanish" group-title="Movies",AXN Latin America Central America
+https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Asx9XMDXSVFcjd" tvg-country="IN" tvg-language="Bhojpuri" group-title="Movies",Bhojpuri Cinema
 https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="XP5bT3gL9RGIRP" tvg-country="PH" tvg-language="" group-title="Movies",Bigscreen TV
-https://bigscreentv.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="TZNdjDVfVrlQUD" tvg-country="RO" tvg-language="Hindi;Romanian" group-title="Movies",Bollywood Classic Romania
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 #EXTINF:-1 tvg-id="enzlbWUJPkIQyG" tvg-country="ES" tvg-language="Spanish" group-title="Movies",Bom Cine
@@ -741,14 +731,6 @@ https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-id="npt66LQQyJpNE9" tvg-country="RO" tvg-language="Romanian" group-title="Movies",CineWow
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
-#EXTINF:-1 tvg-id="gUswhqxHZdKrP1" tvg-country="RU" tvg-language="Russian" group-title="Movies",City Eden KinoAction
-https://cityeden.catcast.tv/content/41333/index.m3u8
-#EXTINF:-1 tvg-id="8Ucx5FG7ngDLh5" tvg-country="RU" tvg-language="Russian" group-title="Movies",City Eden KinoDetektiv
-https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 tvg-id="xjnk7dNYRv7edj" tvg-country="RU" tvg-language="Russian" group-title="Movies",City Eden KinoKlassika
-https://cityeden.catcast.tv/content/34185/index.m3u8
-#EXTINF:-1 tvg-id="hYJqIp24qMnNqd" tvg-country="RU" tvg-language="Russian" group-title="Movies",City Eden KinoMistika
-https://cityeden.catcast.tv/content/40783/index.m3u8
 #EXTINF:-1 tvg-id="hkyMh1FkUqryxv" tvg-country="US" tvg-language="English" group-title="Movies",Classic Cinema
 https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 #EXTINF:-1 tvg-id="UOMFXhyr1JXaa5" tvg-country="BR" tvg-language="Portuguese" group-title="Movies",Classique TV
@@ -985,8 +967,6 @@ https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
 #EXTINF:-1 tvg-id="MYbhEZtWxMLBpp" tvg-country="KZ" tvg-language="Kazakh;Russian" group-title="Movies",Silk Way Cinema
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
-#EXTINF:-1 tvg-id="U4qFQGhb2lylGn" tvg-country="PH" tvg-language="Tagalog" group-title="Movies",Sine Plus
-https://sineplusph.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="8ASIayZG97M5CC" tvg-country="IR" tvg-language="Persian" group-title="Movies",SL 1
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="917SD3APUmI0IC" tvg-country="IR" tvg-language="Persian" group-title="Movies",SL 2
@@ -1097,8 +1077,6 @@ https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
 #EXTINF:-1 tvg-id="94QOTvoD2MmNeP" tvg-country="US" tvg-language="English" group-title="Series",Choppertown
 https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="CZ0c6ZasjBnZ4w" tvg-country="RU" tvg-language="Russian" group-title="Series",City Eden TeleNovella
-https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 tvg-id="OSKKDWCAHjH9Fa" tvg-country="TR" tvg-language="Turkish" group-title="Series",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="vxDRmrDFmkmFwb" tvg-country="US" tvg-language="English" group-title="Series",Cold Case Files
@@ -1145,8 +1123,6 @@ https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3
 https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="tdRees8XYenS7X" tvg-country="UK" tvg-language="English" group-title="Series",McLeod's Daughters
 https://amg00627-amg00627c5-samsung-nz-2807.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mcleodsdaughters-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="U81csRB9YHDFcc" tvg-country="RO" tvg-language="Romanian" group-title="Series",Mireasa
-https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 tvg-id="lUe0NaFHoGcU2K" tvg-country="UK" tvg-language="English" group-title="Series",Most Haunted
 https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="D0c4Jvigf5dKNp" tvg-country="US" tvg-language="English" group-title="Series",Mystery Science Theater 3000
@@ -1273,8 +1249,6 @@ https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="BHktLaXb4NGD72" tvg-country="FR" tvg-language="French" group-title="Animation",Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
-#EXTINF:-1 tvg-id="4QXgwdYwMkY8d0" tvg-country="AR" tvg-language="Spanish" group-title="Animation",LAMIL35 TV
-https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
 #EXTINF:-1 tvg-id="vMgWGkw75a08Mt" tvg-country="FR" tvg-language="French" group-title="Animation",Mangas
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="GEzXSmIDYp7kSV" tvg-country="VE" tvg-language="Spanish" group-title="Animation",MAX Anime
@@ -1477,8 +1451,6 @@ https://starmenajo.com/hls/almahriah/index.m3u8
 https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
 #EXTINF:-1 tvg-id="4f1EFJwCPB3ths" tvg-country="JO" tvg-language="Arabic" group-title="News",Altaghier TV
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
-#EXTINF:-1 tvg-id="rV3PnagTGFyPHD" tvg-country="SD" tvg-language="Arabic" group-title="News",Alzarga TV
-https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
 #EXTINF:-1 tvg-id="sakDoxm67YrysO" tvg-country="US" tvg-language="Dari;Pashto" group-title="News",Amu TV
 https://jmc-live.ercdn.net/amutv/amutv.m3u8
 #EXTINF:-1 tvg-id="14OgEakSRkYx8J" tvg-country="MX" tvg-language="Spanish" group-title="News",AMX Noticias
@@ -1529,8 +1501,6 @@ https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/
 https://mumt05.tangotv.in/87NeALx2ASSAMTALKS/index.m3u8
 #EXTINF:-1 tvg-id="2c7snlK3LlpjiQ" tvg-country="GR" tvg-language="Greek" group-title="News",Astra TV
 https://server.gointernet.gr/live/livestream.m3u8
-#EXTINF:-1 tvg-id="pylCnIUgUIOSQ7" tvg-country="RU" tvg-language="Russian" group-title="News",Astrahan 24
-https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
 #EXTINF:-1 tvg-id="yWhxSw9tWZmtpu" tvg-country="NL" tvg-language="Dutch" group-title="News",AT5
 https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="Kc3HHZPOGrmJWv" tvg-country="CL" tvg-language="Spanish" group-title="News",Atacama Noticias
@@ -1591,8 +1561,6 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE
 #EXTINF:-1 tvg-id="8sVssR2O9ofmMl" tvg-country="FR" tvg-language="French" group-title="News",BFM2
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
-#EXTINF:-1 tvg-id="Wcb7TBAbBXeWFR" tvg-country="IN" tvg-language="Hindi" group-title="News",Bharat AtoZ
-https://live.ekamraott.com/4tv/bharata2z/index.m3u8
 #EXTINF:-1 tvg-id="LFhjRkg5yR0Etl" tvg-country="IN" tvg-language="Urdu" group-title="News",Bharat Express
 https://stream.ottlive.co.in/bharatexpress/index.m3u8
 #EXTINF:-1 tvg-id="X8kUZ92ot89V78" tvg-country="IN" tvg-language="Hindi" group-title="News",Bharat Samachar
@@ -1717,8 +1685,6 @@ https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="9yNXE4zZIsTJlD" tvg-country="IN" tvg-language="Hindi" group-title="News",Cnews Bharat
 https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="4EvTOsIv6UsT6I" tvg-country="AR" tvg-language="Spanish" group-title="News",CNM Noticias
-https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
 #EXTINF:-1 tvg-id="6FLFfPAcHyrZYX" tvg-country="US" tvg-language="English" group-title="News",CNN
 https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="DqexB6yaP4LscU" tvg-country="BR" tvg-language="Portuguese" group-title="News",CNN Brasil
@@ -1845,8 +1811,6 @@ https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index
 https://live.msnetworks.net/express-news/master.m3u8
 #EXTINF:-1 tvg-id="vVfgeuE3MFU5jS" tvg-country="SE" tvg-language="Swedish" group-title="News",Expressen TV
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
-#EXTINF:-1 tvg-id="EGH4PkLrZdkIxm" tvg-country="BF" tvg-language="French" group-title="News",Filinfo TV
-https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="qgqjKHkHjQzR2F" tvg-country="TR" tvg-language="Turkish" group-title="News",Finans Turk TV
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTINF:-1 tvg-id="pKOdpT5WzCBSuI" tvg-country="AM" tvg-language="Armenian" group-title="News",First Channel News
@@ -1905,6 +1869,8 @@ https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
 https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8
 #EXTINF:-1 tvg-id="VrSJXEyDFlYK3Y" tvg-country="IN" tvg-language="Punjabi" group-title="News",Gulistan News
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8
+#EXTINF:-1 tvg-id="DuAbdSsAdwmefq" tvg-country="TR" tvg-language="Turkish" group-title="News",Guneydogu TV
+https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="EGLHx6bgJtwQkq" tvg-country="TR" tvg-language="Turkish" group-title="News",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="HhjGNBJx3fTyee" tvg-country="TR" tvg-language="Turkish" group-title="News",Haber61 TV
@@ -1971,6 +1937,16 @@ https://cdn.ottlive.co.in/indiadailylive/index.m3u8
 https://samitaorigin.tangotv.in/INDIANEWS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="t0sTANVnXvX5pi" tvg-country="IN" tvg-language="Gujarati" group-title="News",India News Gujarati
 https://cdn.pishow.tv/ott/live/339/master.m3u8
+#EXTINF:-1 tvg-id="AmvZ9VDsPZS9HG" tvg-country="IN" tvg-language="Hindi" group-title="News",India News Haryana
+https://fta.ektv.in/live/590/master.m3u8
+#EXTINF:-1 tvg-id="ftYF89xgkKYXlC" tvg-country="IN" tvg-language="Hindi" group-title="News",India News Madhya Pradesh/Chhattisgarh
+https://fta.ektv.in/live/600/master.m3u8
+#EXTINF:-1 tvg-id="4bvbJwszZX8ReT" tvg-country="IN" tvg-language="Punjabi" group-title="News",India News Punjab/Himachal
+https://fta.ektv.in/live/642/master.m3u8
+#EXTINF:-1 tvg-id="fFlhPreDmUClVI" tvg-country="IN" tvg-language="Hindi" group-title="News",India News Rajasthan
+https://fta.ektv.in/live/601/master.m3u8
+#EXTINF:-1 tvg-id="DEK4mBClY3BopN" tvg-country="IN" tvg-language="Hindi" group-title="News",India News Uttar Pradesh
+https://fta.ektv.in/live/304/master.m3u8
 #EXTINF:-1 tvg-id="lqA6q3qlQGQs0z" tvg-country="IN" tvg-language="English" group-title="News",India Today
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
 #EXTINF:-1 tvg-id="aAUaWMmKReqLVZ" tvg-country="IN" tvg-language="Hindi" group-title="News",India TV
@@ -2137,8 +2113,6 @@ https://www.desde-paraguay.com/mega.m3u8
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="nuoLE51tcZs1oV" tvg-country="AR" tvg-language="Spanish" group-title="News",Mercurio Noticias
 https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
-#EXTINF:-1 tvg-id="NTyXj8xoKlplvb" tvg-country="ID" tvg-language="Indonesian" group-title="News",Metro TV
-https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KQhpNcBBX75IXu" tvg-country="IN" tvg-language="Punjabi" group-title="News",Mh 1 News
 https://mumt04.tangotv.in/m18aqlK4MHONENEWS/index.m3u8
 #EXTINF:-1 tvg-id="mOhUb3tHaXu2I9" tvg-country="IR" tvg-language="Persian" group-title="News",Mihan TV
@@ -2221,8 +2195,6 @@ https://wf.newscentral.ng:8443/hls/stream.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3NEWSDAILY24/index.m3u8
 #EXTINF:-1 tvg-id="Epn67NghFcXHEK" tvg-country="IN" tvg-language="Hindi" group-title="News",News India 24x7
 https://samitaorigin.tangotv.in/NEWSINDIA24X7/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="dhsVFIk6WtkUvB" tvg-country="IN" tvg-language="Tamil" group-title="News",News J
-https://cdn.pishow.tv/ott/live/1279/master.m3u8
 #EXTINF:-1 tvg-id="xeDE1aT9ieJqhf" tvg-country="IN" tvg-language="Hindi" group-title="News",News Leader
 https://stream.ottlive.co.in/newsleader/index.m3u8
 #EXTINF:-1 tvg-id="ZSakaiMmLaEJdw" tvg-country="IN" tvg-language="Assamese" group-title="News",News Live
@@ -2577,8 +2549,6 @@ https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="8hJ23CyupQeWvg" tvg-country="ID" tvg-language="Indonesian" group-title="News",Suara Surabaya Visual Radio
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
-#EXTINF:-1 tvg-id="oy323hi3qdqwPY" tvg-country="PK" tvg-language="Urdu" group-title="News",Such TV
-https://video.primexsports.com/suchnews/live/playlist.m3u8
 #EXTINF:-1 tvg-id="HwDvmfZOfCgBZZ" tvg-country="IN" tvg-language="Hindi" group-title="News",Sudarshan News
 https://stream.ottlive.co.in/sudarshannews/index.m3u8
 #EXTINF:-1 tvg-id="ICi7dujn3fVI2S" tvg-country="PK" tvg-language="Urdu" group-title="News",Suno News HD
@@ -2671,8 +2641,6 @@ https://edge2.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 https://redirector.dps.live/hls/turno/playlist.m3u8
 #EXTINF:-1 tvg-id="hv5hUXMQAlrjyb" tvg-country="XK" tvg-language="Albanian" group-title="News",TV Arta
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
-#EXTINF:-1 tvg-id="riJfvbebPYWsNV" tvg-country="BR" tvg-language="Portuguese" group-title="News",TV Brusque
-https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-id="J3nEPCNB7tfIfa" tvg-country="HR" tvg-language="Croatian" group-title="News",TV Jadran
 https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
 #EXTINF:-1 tvg-id="26wbYyZD2WNH5P" tvg-country="CA" tvg-language="Punjabi" group-title="News",TV Punjab
@@ -2715,8 +2683,6 @@ https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 https://stream.tvkstella.pl/stella/stella.m3u8
 #EXTINF:-1 tvg-id="Ll0cYe5an1631F" tvg-country="IN" tvg-language="Hindi" group-title="News",TVN News
 https://cdn.pishow.tv/ott/live/10010/master.m3u8
-#EXTINF:-1 tvg-id="tLTTgdLVk4DLwZ" tvg-country="DO" tvg-language="Spanish" group-title="News",TVN24
-https://edge.essastream.com/vozzmedia/index.m3u8
 #EXTINF:-1 tvg-id="2NOHQqe5XXGwtZ" tvg-country="PL" tvg-language="English" group-title="News",TVP World
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 #EXTINF:-1 tvg-id="QmyDk7u02PWKpA" tvg-country="RO" tvg-language="Romanian" group-title="News",TVR Info
@@ -2729,18 +2695,12 @@ https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjml
 https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8
 #EXTINF:-1 tvg-id="68v5jZBiXMRfcB" tvg-country="HN" tvg-language="Spanish" group-title="News",UNE TV
 https://amixtv.com:8081/unetvhn/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="ijRgoOGCkEYlhK" tvg-country="LB" tvg-language="Arabic" group-title="News",UNews
-https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
-#EXTINF:-1 tvg-id="igJmo5J6YhgXmV" tvg-country="BO" tvg-language="Spanish" group-title="News",Unifranz
-https://edge.enhdtv.com/8192/index.m3u8
 #EXTINF:-1 tvg-id="P0h4bvO7NJJFnP" tvg-country="US" tvg-language="English" group-title="News",USA TODAY
 https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HO6BsDybwFZDWT" tvg-country="IN" tvg-language="Telugu" group-title="News",V6 News
 https://d1rc86nwwc9fag.cloudfront.net/140622/v6newsdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="tAwQOJsEyO3lFT" tvg-country="IN" tvg-language="Hindi" group-title="News",Vande Bharat News
 https://stream.ottlive.co.in/vandebharatnews/index.m3u8
-#EXTINF:-1 tvg-id="uB9b1yC5eoa9ay" tvg-country="IN" tvg-language="Malayalam" group-title="News",VBC News
-https://live.skystream.in/live/vbcthdpza/index.m3u8
 #EXTINF:-1 tvg-id="uuY5YZeX02rDGh" tvg-country="BR" tvg-language="Portuguese" group-title="News",VEJA+ TV
 https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="JrW9i3cofQFUq4" tvg-country="IN" tvg-language="Tamil" group-title="News",Velicham TV
@@ -2783,6 +2743,8 @@ https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/st
 https://livingindiaottlive.akamaized.net/worldpunjabitv/index.m3u8
 #EXTINF:-1 tvg-id="27gO8OUgo1sBUx" tvg-country="US" tvg-language="English" group-title="News",WSOC Now
 https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8
+#EXTINF:-1 tvg-id="i0IVFVKcO4q0n4" tvg-country="IQ" tvg-language="Arabic;Kurdish;Turkish" group-title="News",Zagros 24
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
 #EXTINF:-1 tvg-id="T3FzbK83VWEyWF" tvg-country="IN" tvg-language="Bengali" group-title="News",ZillarBarta News
 https://server.zillarbarta.com/zillarbarta/index.m3u8
 #EXTINF:-1 tvg-id="ToqlJvEl39Hjn4" tvg-country="US" tvg-language="Spanish" group-title="Documentary",Animal Planet Latin America
@@ -2795,6 +2757,8 @@ https://live-documentary.asharq.com/asharq.m3u8
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 #EXTINF:-1 tvg-id="BKprRPWc9ugskl" tvg-country="US" tvg-language="English" group-title="Documentary",Backstage
 https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
+#EXTINF:-1 tvg-id="OULTM0gM1sr5Ul" tvg-country="TR" tvg-language="English" group-title="Documentary",BBC Earth Turkiye
+https://one.st23.lol/hls/bbc/index.m3u8
 #EXTINF:-1 tvg-id="eQ0MWZIQb0YBdg" tvg-country="US" tvg-language="English" group-title="Documentary",BBC Earth US
 https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="il2nOFg4MhHcyB" tvg-country="UK" tvg-language="English" group-title="Documentary",BBC Four HD
@@ -3041,10 +3005,6 @@ https://tv.phil.rocks/live/stream.m3u8
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 tvg-id="YVZxTC9dQaBTqc" tvg-country="CL" tvg-language="Spanish" group-title="Music",Chocolate FM
 https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8
-#EXTINF:-1 tvg-id="Lk2MXbqIFnMEMM" tvg-country="RU" tvg-language="Russian" group-title="Music",City Eden Classic Music
-https://cityeden.catcast.tv/content/47400/index.m3u8
-#EXTINF:-1 tvg-id="9QIFKg7aQ0UqIc" tvg-country="RU" tvg-language="Russian" group-title="Music",City Eden Play
-https://cityeden.catcast.tv/content/34100/index.m3u8
 #EXTINF:-1 tvg-id="S1ZYN7hADGka8A" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",City TV
 https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-id="tfhLdJUxaIEPI8" tvg-country="CA" tvg-language="English" group-title="Music",CKNO-FM
@@ -3129,8 +3089,6 @@ https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
 #EXTINF:-1 tvg-id="4JFA13OLSSJXv5" tvg-country="JM" tvg-language="English" group-title="Music",Fame95 FM
 https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 tvg-id="FuiSRD0mYmX331" tvg-country="PY" tvg-language="Spanish" group-title="Music",Farra Play
-https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-id="JUHY7ZFUwE8O9n" tvg-country="DE" tvg-language="German;Turkish" group-title="Music",Finest TV
 https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="3PQ0eIc5ACKlQF" tvg-country="IT" tvg-language="Italian" group-title="Music",FM ITALIA
@@ -3149,8 +3107,6 @@ https://streamunoapp.com:3553/live/cromtvlive.m3u8
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 #EXTINF:-1 tvg-id="97DWduUX5Hf0aj" tvg-country="MQ" tvg-language="French" group-title="Music",FUSION TV
 https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
-#EXTINF:-1 tvg-id="IJ7gZA2UwesadP" tvg-country="PE" tvg-language="Spanish" group-title="Music",Galactica TV
-https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
 #EXTINF:-1 tvg-id="8gsIGJHNjegWLu" tvg-country="CL" tvg-language="Spanish" group-title="Music",Genial TV
 https://v1.tustreaming.cl/genialtv/index.m3u8
 #EXTINF:-1 tvg-id="A3vCuoFXBOegkR" tvg-country="NL" tvg-language="Dutch" group-title="Music",Gigant FM
@@ -3227,8 +3183,6 @@ https://k100streymi.mbl.is/beint/k100/index.m3u8
 https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
 #EXTINF:-1 tvg-id="UmcRq72YoJy6Dg" tvg-country="IL" tvg-language="English;Hebrew" group-title="Music",Karaoke Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="4MzSBBmB0C1tiF" tvg-country="PE" tvg-language="Spanish" group-title="Music",Karibena
-https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="PMA4oYVtGpr60x" tvg-country="AF" tvg-language="Pashto" group-title="Music",Kayhan TV
 https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="j1Osxy010FfNXv" tvg-country="IT" tvg-language="Italian" group-title="Music",Kiss Kiss Napoli TV
@@ -3331,8 +3285,6 @@ https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da9
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
 #EXTINF:-1 tvg-id="nx3JzTzrNYk3dh" tvg-country="FR" tvg-language="French" group-title="Music",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="5gU0KM4Sn73Y6s" tvg-country="GR" tvg-language="Greek" group-title="Music",Messatida TV
-https://rtmp.streams.ovh:8081/mtv/index.m3u8
 #EXTINF:-1 tvg-id="iKWwtXoSIYPCGC" tvg-country="US" tvg-language="Spanish" group-title="Music",Metaleitor TV
 https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 #EXTINF:-1 tvg-id="nZf5oRgjRdisx5" tvg-country="EC" tvg-language="Spanish" group-title="Music",Metropoli Medios TV
@@ -3381,6 +3333,8 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
 https://hls.navahang.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="leWgfh6XDv14BX" tvg-country="US" tvg-language="English" group-title="Music",NEW K-POP
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
+#EXTINF:-1 tvg-id="LPJDqWkJ3mRR4C" tvg-country="SA" tvg-language="Arabic" group-title="Music",Nidae AlIslam Radio
+https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
 #EXTINF:-1 tvg-id="jayXIuE2ZTPuwx" tvg-country="UK" tvg-language="English" group-title="Music",Now 70s
 https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="XZczg4azCqaOYB" tvg-country="PL" tvg-language="English" group-title="Music",NOW 70s
@@ -3495,8 +3449,6 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/in
 https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/index.m3u8
 #EXTINF:-1 tvg-id="QUftSDxya2fWl7" tvg-country="IN" tvg-language="Punjabi" group-title="Music",Punjabi Hits
 https://livingindia.ottlive.co.in/punjabihits/index.m3u8
-#EXTINF:-1 tvg-id="Lj0jcKEiUbdUoD" tvg-country="IN" tvg-language="Punjabi" group-title="Music",Punjabi Music HD
-https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="Jsd2dlDoikBw5b" tvg-country="EC" tvg-language="Spanish" group-title="Music",Punto Rojo Radio
 https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
 #EXTINF:-1 tvg-id="VMIbt20f2NiiTt" tvg-country="CA" tvg-language="English" group-title="Music",Qello Concerts by Stingray
@@ -3519,8 +3471,6 @@ https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8
 https://radioclubdj.pro/stream/tv.m3u8
 #EXTINF:-1 tvg-id="UjRL7OkGaXKBmt" tvg-country="PY" tvg-language="Spanish" group-title="Music",Radio Colmenar 92.5 FM
 https://tvdatta.com:3041/live/colmenarlive.m3u8
-#EXTINF:-1 tvg-id="Xt24rqtDs7DtGk" tvg-country="AR" tvg-language="Spanish" group-title="Music",Radio Conexion Web TV
-https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
 #EXTINF:-1 tvg-id="2b995oga1yYqLK" tvg-country="EC" tvg-language="Spanish" group-title="Music",Radio Cuenca Estereo
 https://eu1.servers10.com:8081/8074/index.m3u8
 #EXTINF:-1 tvg-id="Xd3CFrHmzj9MdH" tvg-country="CH" tvg-language="Italian" group-title="Music",RADIO DISCOunt TV
@@ -3563,10 +3513,10 @@ https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
 #EXTINF:-1 tvg-id="mJwYIq4WQH48qf" tvg-country="RO" tvg-language="Romanian" group-title="Music",Radio Romania 3Net
 https://media.3netmedia.ro/hls/stream.m3u8
-#EXTINF:-1 tvg-id="BEYVH24fbdnqEV" tvg-country="RO" tvg-language="Romanian" group-title="Music",Radio Romania Antena Satelor
-https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8
 #EXTINF:-1 tvg-id="0hTvnidOr78iNU" tvg-country="RO" tvg-language="Romanian" group-title="Music",Radio Romania Iasi
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
+#EXTINF:-1 tvg-id="okDHJ83ZlAyFOY" tvg-country="RO" tvg-language="Romanian" group-title="Music",Radio Romania Oltenia-Craiova
+https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
 #EXTINF:-1 tvg-id="lu21lJ2ydo0AAT" tvg-country="RO" tvg-language="Romanian" group-title="Music",Radio Romania Targu Mures
 https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
 #EXTINF:-1 tvg-id="lyKMcAtKzoxbWQ" tvg-country="PE" tvg-language="Spanish" group-title="Music",Radio Rumba TV
@@ -3841,8 +3791,6 @@ https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
 https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
 #EXTINF:-1 tvg-id="M48lVVlGSm7NHM" tvg-country="DE" tvg-language="German;Hungarian" group-title="Music",TV Bozsike Hamburg HD
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
-#EXTINF:-1 tvg-id="mLgNvZ4NFF7VAQ" tvg-country="CV" tvg-language="Portuguese" group-title="Music",TV Cidade
-https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
 #EXTINF:-1 tvg-id="U0xG42x0mE1GTr" tvg-country="PE" tvg-language="Spanish" group-title="Music",TV Peruanisima
 https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
 #EXTINF:-1 tvg-id="pZ7DVIEngrRQGF" tvg-country="RO" tvg-language="Romanian" group-title="Music",TVR Folclor
@@ -3895,6 +3843,10 @@ https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8
 #EXTINF:-1 tvg-id="bmK9McortbPFr4" tvg-country="MX" tvg-language="Spanish" group-title="Music",Vision Television
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
+#EXTINF:-1 tvg-id="K5EAZFvuWObb4f" tvg-country="RU" tvg-language="Russian" group-title="Music",VIVA Russia
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
+#EXTINF:-1 tvg-id="KTfqjR2nJysy7l" tvg-country="CR" tvg-language="Spanish" group-title="Music",VM Latino
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
 #EXTINF:-1 tvg-id="lyisHWGyNS2hyW" tvg-country="CR" tvg-language="Spanish" group-title="Music",VoiceOver Radio TV
 https://cloudvideo.servers10.com:8081/8198/index.m3u8
 #EXTINF:-1 tvg-id="WAshLHkYNk3KeX" tvg-country="DE" tvg-language="German" group-title="Music",Volksmusik TV
@@ -4087,6 +4039,8 @@ https://mumt06.tangotv.in/qYyB8fXVANJANTV/index.m3u8
 https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="dM4vQpiHzApyek" tvg-country="DO" tvg-language="Spanish" group-title="Entertainment",Antena 21
 https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
+#EXTINF:-1 tvg-id="hqS1qCVILZbC3f" tvg-country="GH" tvg-language="English" group-title="Entertainment",AP TV
+https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="eyWZJwSMKDoI2y" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Apna Punjab TV
 https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
 #EXTINF:-1 tvg-id="o8Dfvg1m7ashdC" tvg-country="DE" tvg-language="German" group-title="Entertainment",arte (DE)
@@ -4121,8 +4075,6 @@ https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
 https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
 #EXTINF:-1 tvg-id="rHDMB2I74rwAns" tvg-country="PR" tvg-language="Spanish" group-title="Entertainment",Buena TV
 https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8
-#EXTINF:-1 tvg-id="dvAsCRmAea7AvE" tvg-country="BI" tvg-language="Rundi" group-title="Entertainment",Buja TV
-https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8
 #EXTINF:-1 tvg-id="hPzjEie30NGtzn" tvg-country="US" tvg-language="English" group-title="Entertainment",Buzzr
 https://buzzr-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="e6zUF4j3Utw6KG" tvg-country="FR" tvg-language="French" group-title="Entertainment",C Star
@@ -4131,8 +4083,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Vrn45RY7y1zcD6" tvg-country="CL" tvg-language="Spanish" group-title="Entertainment",Canal Chilote
 https://videostream.chileservidores.com:8081/chiloe2/index.m3u8
-#EXTINF:-1 tvg-id="QA1x5OQRH7UVPJ" tvg-country="CO" tvg-language="Spanish" group-title="Entertainment",Canal Nets
-https://movil.ejeserver.com/live/nets.m3u8
 #EXTINF:-1 tvg-id="lEav7DEwkvbo0f" tvg-country="AR" tvg-language="Spanish" group-title="Entertainment",Canal Pulpo TV
 https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 #EXTINF:-1 tvg-id="8wch0b4bAAxnPo" tvg-country="CO" tvg-language="Spanish" group-title="Entertainment",Canal Womtv
@@ -4155,6 +4105,8 @@ https://edge17.vedge.infomaniak.com/livecast/ik:compack_media_1/playlist.m3u8
 https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
 #EXTINF:-1 tvg-id="cgvTkLP9OSObzh" tvg-country="AR" tvg-language="Spanish" group-title="Entertainment",Caras TV
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ybVGFNnhwmZ0GU" tvg-country="TG" tvg-language="French" group-title="Entertainment",Chandel TV
+https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
 #EXTINF:-1 tvg-id="KbWB9VVRnnT7UN" tvg-country="RU" tvg-language="Russian" group-title="Entertainment",Channel 8
 https://tshift-1.telecoma.tv/8channel/index.m3u8
 #EXTINF:-1 tvg-id="OhHE64oK7ZXx5g" tvg-country="RU" tvg-language="Russian" group-title="Entertainment",Che!
@@ -4211,8 +4163,6 @@ https://live.skystream.in/live/drishya5060/index.m3u8
 https://live.skystream.in/live/DrisyaPala2924/index.m3u8
 #EXTINF:-1 tvg-id="yTyLOVRPCTae4T" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Drisya TV
 https://live.skystream.in/live/drishyakarunagapally/index.m3u8
-#EXTINF:-1 tvg-id="KutUbScYEcqvqz" tvg-country="PH" tvg-language="Tagalog" group-title="Entertainment",Durian TV
-https://duriantvph.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="2hAphSEfPePYVe" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",E 24
 https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
 #EXTINF:-1 tvg-id="xUhiIIzFzr2BeH" tvg-country="TR" tvg-language="Turkish" group-title="Entertainment",Edessa TV
@@ -4327,8 +4277,6 @@ https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
 https://live.msnetworks.net/hum-sitaray/master.m3u8
 #EXTINF:-1 tvg-id="C4oPB66sb3tk07" tvg-country="PK" tvg-language="Urdu" group-title="Entertainment",Hum TV
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="5ylmup4ChZMQ5g" tvg-country="PH" tvg-language="Tagalog" group-title="Entertainment",Hype TV
-https://hypetvphbydtmmbs.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="VVjqj96dpDuWW3" tvg-country="MX" tvg-language="Spanish" group-title="Entertainment",IERTBCS Canal 8.2
 https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
 #EXTINF:-1 tvg-id="RsxWf2Vn2GI4w7" tvg-country="US" tvg-language="English" group-title="Entertainment",Impact Network
@@ -4347,8 +4295,6 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
 https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="g6nacBZmY3YsUr" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Italia 2
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
-#EXTINF:-1 tvg-id="dytKAoNeSNBKGD" tvg-country="KH" tvg-language="Khmer" group-title="Entertainment",iTV HD
-https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-id="2iCqUFHHLWJhjx" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Jaihind TV
 https://samitaorigin.tangotv.in/JAIHIND/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="plB7keRPLB8ziF" tvg-country="FI" tvg-language="Finnish" group-title="Entertainment",Jim
@@ -4561,6 +4507,8 @@ https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/petstv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="LwA5028hMgNMuT" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Polimer TV
 https://mumt04.tangotv.in/m18aqlK4POLIMERTV/index.m3u8
+#EXTINF:-1 tvg-id="2BUOGme9iVm1bq" tvg-country="PY" tvg-language="Spanish" group-title="Entertainment",Popu TV
+https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion
 #EXTINF:-1 tvg-id="Qr9hVGq64gpwew" tvg-country="AR" tvg-language="Spanish" group-title="Entertainment",Power Max Radio TV
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 #EXTINF:-1 tvg-id="0dyYWdL2ThKM9F" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Powran Media
@@ -4573,8 +4521,6 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/in
 https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8
 #EXTINF:-1 tvg-id="S6bgzNDIMhyMj9" tvg-country="IN" tvg-language="Punjabi" group-title="Entertainment",Punjab Plus
 https://punjabplustv.akamaized.net/punjabplustv/master.m3u8
-#EXTINF:-1 tvg-id="bgKDA0WTNFHCAZ" tvg-country="IN" tvg-language="Punjabi" group-title="Entertainment",Punjabi TV
-https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ReU46IvJ4Ajzlt" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Q TV
 https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
 #EXTINF:-1 tvg-id="rZOVO8gCJIj632" tvg-country="DO" tvg-language="Spanish" group-title="Entertainment",R&E TV
@@ -4663,10 +4609,6 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 #EXTINF:-1 tvg-id="yPVwjKCneNspdH" tvg-country="GR" tvg-language="Greek" group-title="Entertainment",Star Channel International
 https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
-#EXTINF:-1 tvg-id="wTn8t48jb6lXBN" tvg-country="PH" tvg-language="Tagalog" group-title="Entertainment",Star Television
-https://startelevisionph.itunerworldwide.workers.dev/master.live.m3u8
-#EXTINF:-1 tvg-id="25KpPpidlrPZ8K" tvg-country="PH" tvg-language="Tagalog" group-title="Entertainment",Star TV Philippines
-https://startvphilippines.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="nUIhrbSOF3kafa" tvg-country="UK" tvg-language="English;Tamil" group-title="Entertainment",Star Vijay UK
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="702PMaxl6Vfd8o" tvg-country="UK" tvg-language="Hindi" group-title="Entertainment",StarPlus
@@ -4683,6 +4625,8 @@ https://stream.galaxyott.live/live/subintv/index.m3u8
 https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8
 #EXTINF:-1 tvg-id="KulpGXiD7H6QWL" tvg-country="DO" tvg-language="Spanish" group-title="Entertainment",Super7FM
 https://stream.haislin.com/super7fm/index.m3u8
+#EXTINF:-1 tvg-id="41uGNC4xOLrwVn" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Suriya TV
+https://stream.ottlive.co.in/suryatvtamil/index.m3u8
 #EXTINF:-1 tvg-id="JsbNdT4dnazx9Z" tvg-country="UA" tvg-language="Ukrainian" group-title="Entertainment",Svarozhychy
 https://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
 #EXTINF:-1 tvg-id="EixylRxNIczwBp" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Swastik Stories
@@ -5081,8 +5025,6 @@ https://edge.essastream.com/aiontelevision/playlist.m3u8
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTINF:-1 tvg-id="hCnlUCWzC85Pyo" tvg-country="RU" tvg-language="Russian" group-title="Other",AIST TV
 https://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="o7f2wdALXEzHZs" tvg-country="AE" tvg-language="Arabic;English" group-title="Other",Ajman TV
-https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="G1CAa8sjHt4uOy" tvg-country="US" tvg-language="English" group-title="Other",Akaku 53
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch1/video.m3u8
 #EXTINF:-1 tvg-id="PUG1QWNvUPnmZu" tvg-country="US" tvg-language="English" group-title="Other",Akaku 54
@@ -5091,8 +5033,6 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch2/video.m3u8
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch3/video.m3u8
 #EXTINF:-1 tvg-id="7COae96uG7VRpK" tvg-country="TR" tvg-language="Turkish" group-title="Other",Aksu TV
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:-1 tvg-id="vNzaBFNwp2L4XM" tvg-country="ID" tvg-language="Indonesian" group-title="Other",AKTV
-https://akativi.siar.us/live/akativi.m3u8
 #EXTINF:-1 tvg-id="ccusPPeyj6EtkB" tvg-country="IQ" tvg-language="Arabic" group-title="Other",Al Iraqia
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 #EXTINF:-1 tvg-id="3A2dDEUuoabDyM" tvg-country="IQ" tvg-language="Kurdish" group-title="Other",Al Iraqia Kurdish
@@ -5247,6 +5187,8 @@ https://linear-306.frequency.stream/mt/vizio/306/hls/master/playlist.m3u8
 https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 #EXTINF:-1 tvg-id="K0FRmHrggxRl0x" tvg-country="BR" tvg-language="Portuguese" group-title="Other",Araruna TV
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
+#EXTINF:-1 tvg-id="Zzw5XdFQULzoOQ" tvg-country="TR" tvg-language="Turkish" group-title="Other",Aras TV
+https://2.rtmp.org/tv217/yayin.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="uo4r4AgtnKSByN" tvg-country="IR" tvg-language="Persian" group-title="Other",Arax TV
 https://araxhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="St2qkTona3Ty3W" tvg-country="RO" tvg-language="Romanian" group-title="Other",Ardeal TV
@@ -5302,7 +5244,7 @@ https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
 #EXTINF:-1 tvg-id="OjULEJEZVhhZ9N" tvg-country="BE" tvg-language="Dutch" group-title="Other",ATV (BE)
 https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
 #EXTINF:-1 tvg-id="UBjqGDOceqJLt2" tvg-country="TR" tvg-language="Turkish" group-title="Other",ATV (TR)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 #EXTINF:-1 tvg-id="lHa4V9RdrTKUbj" tvg-country="TR" tvg-language="Turkish" group-title="Other",ATV Alanya
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="2sTjxtrj9lt5zW" tvg-country="CO" tvg-language="Spanish" group-title="Other",ATV Colombia
@@ -5531,8 +5473,6 @@ https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
 https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8
 #EXTINF:-1 tvg-id="pLvvIHwNvLfbzP" tvg-country="US" tvg-language="English" group-title="Other",Bondi Rescue
 https://pb-xcqdiadvt1x0q.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-id="zi89aJl9FoLNYA" tvg-country="PR" tvg-language="Spanish" group-title="Other",Boricua TV
-https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8
 #EXTINF:-1 tvg-id="lbVppOys0N4toA" tvg-country="UK" tvg-language="English" group-title="Other",Born to Kill
 https://amg00654-itv-amg00654c7-samsung-gb-1168.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-truelives-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-id="yCMKeXQRVBIK53" tvg-country="BE" tvg-language="French" group-title="Other",Bouke
@@ -5569,9 +5509,7 @@ https://amg00654-itv-amg00654c25-samsung-gb-4838.playouts.now.amagi.tv/playlist.
 https://edge.kuzeykibrissmart.tv/brt1hd/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="ziuntWEdzzX9AW" tvg-country="CY" tvg-language="Turkish" group-title="Other",BRT 2
 https://edge.kuzeykibrissmart.tv/brt2hd/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="lV8zHLVhKEPFpW" tvg-country="ID" tvg-language="Indonesian" group-title="Other",BRTV (ID)
-https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
-#EXTINF:-1 tvg-id="WjndAfYgzOKuol" tvg-country="TR" tvg-language="Turkish" group-title="Other",BRTV (TR)
+#EXTINF:-1 tvg-id="WjndAfYgzOKuol" tvg-country="TR" tvg-language="Turkish" group-title="Other",BRTV
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 #EXTINF:-1 tvg-id="XSlKJ9xyYgIwpX" tvg-country="RU" tvg-language="Russian" group-title="Other",BST
 https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
@@ -5609,6 +5547,8 @@ https://d1727vwt6h9ghr.cloudfront.net/BuzzFeed_Unsolved.m3u8
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099
 #EXTINF:-1 tvg-id="7b5TjPCfAQClP0" tvg-country="AR" tvg-language="Spanish" group-title="Other",BVC
 https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
+#EXTINF:-1 tvg-id="iuwB8cRf8NcBWz" tvg-country="NL" tvg-language="Dutch" group-title="Other",BVN
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="skwM4qugb0bpHH" tvg-country="US" tvg-language="English" group-title="Other",BX Omni
 https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="xCsQ7dJnPDumil" tvg-country="BE" tvg-language="French" group-title="Other",BX1
@@ -5631,8 +5571,6 @@ https://srvx1.selftv.video/cafe/live/playlist.m3u8
 https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
 #EXTINF:-1 tvg-id="kCepsLczWIFoPU" tvg-country="CL" tvg-language="Spanish" group-title="Other",Caldera Vision
 https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8
-#EXTINF:-1 tvg-id="GYpj19hD6m2qFh" tvg-country="MX" tvg-language="Spanish" group-title="Other",California Medios TV
-https://s5.mexside.net:1936/medios/medios/playlist.m3u8
 #EXTINF:-1 tvg-id="oSdd0QQnxFVsc5" tvg-country="CO" tvg-language="Spanish" group-title="Other",CaliTV
 https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
 #EXTINF:-1 tvg-id="e7VlkihiErtaul" tvg-country="IN" tvg-language="Telugu" group-title="Other",Calvary TV
@@ -5651,26 +5589,14 @@ https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8
 https://live.canthotv.vn/live/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="9mkVX2EDgu3ZHf" tvg-country="VN" tvg-language="Vietnamese" group-title="Other",Can Tho TV 3
 https://live.canthotv.vn/cs3/tv/chunklist.m3u8
-#EXTINF:-1 tvg-id="UdwLrkNBomgYFb" tvg-country="US" tvg-language="English" group-title="Other",CAN TV19
-https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8
-#EXTINF:-1 tvg-id="fOG1qbogQZTVfu" tvg-country="US" tvg-language="English" group-title="Other",CAN TV21
-https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
-#EXTINF:-1 tvg-id="8Cr0FQW3gzyE90" tvg-country="US" tvg-language="English" group-title="Other",CAN TV27
-https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8
-#EXTINF:-1 tvg-id="mRzNta4plxOYPT" tvg-country="US" tvg-language="English" group-title="Other",CAN TV36
-https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
 #EXTINF:-1 tvg-id="IpRxoQDxfg6HEe" tvg-country="DO" tvg-language="Spanish" group-title="Other",Cana TV Digital
 https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8
 #EXTINF:-1 tvg-id="RGisQUNDzBMFhg" tvg-country="UK" tvg-language="English;French" group-title="Other",Canaf54 TV
 https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
 #EXTINF:-1 tvg-id="X0fe1ozGC5qVsh" tvg-country="CR" tvg-language="Spanish" group-title="Other",Canal 1
 https://vid.canal1cr.com:3424/multi_live/play.m3u8
-#EXTINF:-1 tvg-id="bL20OQOX6GoIrZ" tvg-country="CL" tvg-language="Spanish" group-title="Other",Canal 1 Nuble
-https://tls-cl.cdnz.cl/canal21tv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="BA2zgdztkoznjs" tvg-country="NI" tvg-language="Spanish" group-title="Other",Canal 10 (NI)
+#EXTINF:-1 tvg-id="BA2zgdztkoznjs" tvg-country="NI" tvg-language="Spanish" group-title="Other",Canal 10
 https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8
-#EXTINF:-1 tvg-id="vNCLFtuOMVJo2z" tvg-country="SV" tvg-language="Spanish" group-title="Other",Canal 10 (SV)
-https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
 #EXTINF:-1 tvg-id="om7GIuOIZrQShy" tvg-country="MX" tvg-language="Spanish" group-title="Other",Canal 10 Durango
 https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
 #EXTINF:-1 tvg-id="SqghNOXg1M31wz" tvg-country="AR" tvg-language="Spanish" group-title="Other",Canal 10 Goya
@@ -5691,10 +5617,6 @@ https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
 https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Qr0cIHDlbyjoJ5" tvg-country="GT" tvg-language="Spanish" group-title="Other",Canal 13 Chiquimula
 https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
-#EXTINF:-1 tvg-id="tkEITU2bEZ7qMi" tvg-country="GT" tvg-language="Spanish" group-title="Other",Canal 13 Esquipulas
-https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
-#EXTINF:-1 tvg-id="G9r4ymgFpyAcFs" tvg-country="CO" tvg-language="Spanish" group-title="Other",Canal 2 Alpavision Neiva
-https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
 #EXTINF:-1 tvg-id="DpnzXicEKSJJa1" tvg-country="AR" tvg-language="Spanish" group-title="Other",Canal 2 Gualeguay
 https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
 #EXTINF:-1 tvg-id="IWvykabh19mF8z" tvg-country="AR" tvg-language="Spanish" group-title="Other",Canal 2 Mar del Plata
@@ -5751,8 +5673,6 @@ https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 #EXTINF:-1 tvg-id="j1Mx0NYk5KtzPX" tvg-country="AR" tvg-language="Spanish" group-title="Other",Canal 4 San Juan
 https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
-#EXTINF:-1 tvg-id="5VJcSR2emAtR9y" tvg-country="AR" tvg-language="Spanish" group-title="Other",Canal 4 Teleaire
-https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
 #EXTINF:-1 tvg-id="UDMd7kyyZOsiGV" tvg-country="AR" tvg-language="Spanish" group-title="Other",Canal 4 Villa Dolores
 https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
 #EXTINF:-1 tvg-id="HAcrNNQqFwVBJ5" tvg-country="MX" tvg-language="Spanish" group-title="Other",Canal 44
@@ -5811,8 +5731,6 @@ https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
 #EXTINF:-1 tvg-id="16ZV6lbP1V61Qg" tvg-country="AR" tvg-language="Spanish" group-title="Other",Canal 99 Miramar
 https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
-#EXTINF:-1 tvg-id="JzWuJRhbU4cnog" tvg-country="UY" tvg-language="Spanish" group-title="Other",Canal ALMA
-https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 #EXTINF:-1 tvg-id="2vVci7MeIBudgn" tvg-country="CH" tvg-language="German" group-title="Other",Canal Alpha Jura
 https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
 #EXTINF:-1 tvg-id="EDuoxij0nldVBm" tvg-country="CH" tvg-language="German" group-title="Other",Canal Alpha Neuchatel
@@ -5849,8 +5767,6 @@ https://movil.ejeserver.com/live/teledoradahd.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="IHLYD7UF6TycXK" tvg-country="DO" tvg-language="Spanish" group-title="Other",Canal Multivision
 https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8
-#EXTINF:-1 tvg-id="TyxS0DwDeprIWG" tvg-country="UY" tvg-language="Spanish" group-title="Other",Canal Once Plus
-https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
 #EXTINF:-1 tvg-id="Rexjgi9hzCbRd0" tvg-country="AR" tvg-language="Spanish" group-title="Other",Canal Provincial
 https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
 #EXTINF:-1 tvg-id="CjjJWwnxdtJ1Na" tvg-country="ES" tvg-language="Spanish" group-title="Other",Canal San Roque
@@ -6069,8 +5985,6 @@ https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
 #EXTINF:-1 tvg-id="N8V8XimxQP0uNj" tvg-country="US" tvg-language="Spanish" group-title="Other",Cine en Espanol
 https://amg02724-somos-amg02724c1-klowdtv-us-2002.playouts.now.amagi.tv/playlist/amg02724-somosfast-cineenespanol-klowdtvus/playlist.m3u8
-#EXTINF:-1 tvg-id="tZoxzmEFVhCCUN" tvg-country="DO" tvg-language="Spanish" group-title="Other",Cinevision Canal 19
-https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8
 #EXTINF:-1 tvg-id="dSBUaKYtXm09an" tvg-country="DE" tvg-language="Kurdish" group-title="Other",Cira TV
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
 #EXTINF:-1 tvg-id="iQlOYUYjz5tixq" tvg-country="US" tvg-language="English" group-title="Other",City TV Carlsbad
@@ -6101,8 +6015,6 @@ https://livestream.telvue.com/cmap4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlis
 https://livestream.telvue.com/cmap5/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="3NkZV2EqiGK6JS" tvg-country="US" tvg-language="English" group-title="Other",CMTV
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/costamesa/G0075_002/playlist.m3u8
-#EXTINF:-1 tvg-id="5UNNnPvR2HyEJi" tvg-country="CO" tvg-language="Spanish" group-title="Other",CNC Bugavision
-https://movil.ejeserver.com/live/cncbuga.m3u8
 #EXTINF:-1 tvg-id="x6DFE9oO7loqZ4" tvg-country="PE" tvg-language="Spanish" group-title="Other",CNC Cajamarca
 https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 #EXTINF:-1 tvg-id="vlNh6cGmLuP4h1" tvg-country="CO" tvg-language="Spanish" group-title="Other",CNC Pereira
@@ -6296,7 +6208,7 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/in
 #EXTINF:-1 tvg-id="z0oH1wCQD5aNY9" tvg-country="IN" tvg-language="English" group-title="Other",DD Nagaland
 https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
 #EXTINF:-1 tvg-id="HA16VpSMCdhd7c" tvg-country="IN" tvg-language="Odia" group-title="Other",DD Odia
-https://fta.ektv.in/live/384/master.m3u8
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
 #EXTINF:-1 tvg-id="5dV3txL4hBPAlZ" tvg-country="IN" tvg-language="Hindi" group-title="Other",DD Rajasthan
 https://cdn.pishow.tv/ott/live/34/master.m3u8
 #EXTINF:-1 tvg-id="UaAJjs4ajOeKkd" tvg-country="IN" tvg-language="Marathi" group-title="Other",DD Sahyadri
@@ -6507,8 +6419,6 @@ https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8
 https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8
 #EXTINF:-1 tvg-id="D64rjLP065KQ1v" tvg-country="RU" tvg-language="Russian" group-title="Other",Enisey
 https://tshift-1.telecoma.tv/enisei/index.m3u8
-#EXTINF:-1 tvg-id="eKupfaThSAa8YD" tvg-country="DO" tvg-language="Spanish" group-title="Other",Enntivision
-https://edge.essastream.com/enntivision/playlist.m3u8
 #EXTINF:-1 tvg-id="HthG1f5L2KKGYL" tvg-country="DO" tvg-language="Spanish" group-title="Other",entelevision
 https://stream.haislin.com/entelevision/index.m3u8
 #EXTINF:-1 tvg-id="2fPPM3f7yHGrfK" tvg-country="DO" tvg-language="Spanish" group-title="Other",Enterate RD
@@ -6785,6 +6695,8 @@ https://amg00436-osg-amg00436c7-vizio-us-8353.playouts.now.amagi.tv/playlist.m3u
 https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8
 #EXTINF:-1 tvg-id="HJFGFp2KLgS2aV" tvg-country="US" tvg-language="Persian" group-title="Other",Ganj e Hozour TV
 https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GD6GIT9MV0x6kz" tvg-country="CR" tvg-language="Spanish" group-title="Other",Garabito TV
+https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
 #EXTINF:-1 tvg-id="lagHJficp6nYbz" tvg-country="BR" tvg-language="Portuguese" group-title="Other",ge Fast
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NXr5JJCUZWuMub" tvg-country="FR" tvg-language="French" group-title="Other",Generations TV
@@ -6935,8 +6847,6 @@ https://aenetworks.global.transmit.live/hls/67be3e4696054518835e5d04/v1/aenetwor
 https://amg00276-amg00276c4-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00276-amg00276c4-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="CRZZ04ZKgBbKmT" tvg-country="UK" tvg-language="English" group-title="Other",History Hunters
 https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="hJP0GSnYM15Xax" tvg-country="KR" tvg-language="Korean" group-title="Other",HLAJ-DTV
-https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 #EXTINF:-1 tvg-id="LeEKq1Wp81fOe3" tvg-country="KR" tvg-language="Korean" group-title="Other",HLAN-DTV
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="ZpIxJu3hiv2BaE" tvg-country="KR" tvg-language="Korean" group-title="Other",HLAO-DTV
@@ -7021,6 +6931,8 @@ https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
 https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
 #EXTINF:-1 tvg-id="F9aDzRqkUxfvHV" tvg-country="CA" tvg-language="French" group-title="Other",Ici Radio-Canada Télé Manitoba (CBWFT-DT)
 https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
+#EXTINF:-1 tvg-id="MxGLQzbmn1eRI9" tvg-country="CA" tvg-language="French" group-title="Other",Ici Radio-Canada Télé Mauricie/Centre-du-Québec (CKTM-DT)
+https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
 #EXTINF:-1 tvg-id="lefO7v4n3VvVMP" tvg-country="CA" tvg-language="French" group-title="Other",Ici Radio-Canada Télé Ontario (CBLFT-DT)
 https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
 #EXTINF:-1 tvg-id="PY9x4pkcZHp0a4" tvg-country="CA" tvg-language="French" group-title="Other",Ici Radio-Canada Télé Ottawa/Gatineau (CBOFT-DT)
@@ -7035,8 +6947,6 @@ https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
 https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
 #EXTINF:-1 tvg-id="c53RhFBvJqM5zG" tvg-country="ES" tvg-language="Spanish" group-title="Other",Ideas en 5 minutos
 https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="c2HqQBWO0k3xhn" tvg-country="GY" tvg-language="English" group-title="Other",Ignite Television
-https://rpn.bozztv.com/ignitelive/ignitetv/ignitetv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="9vMtLv0JIYsKG8" tvg-country="TR" tvg-language="Kurdish;Turkish;Zaza" group-title="Other",Ilke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 #EXTINF:-1 tvg-id="Grm4rZFIs5yHyN" tvg-country="FR" tvg-language="French" group-title="Other",ILTV
@@ -7049,8 +6959,6 @@ https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
 https://tv.cdn.xsg.ge/imedihd/index.m3u8
 #EXTINF:-1 tvg-id="v8mYcT7BcnwNd4" tvg-country="PE" tvg-language="Spanish" group-title="Other",Imperial Television
 https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="4HfmIkncFKbS69" tvg-country="BO" tvg-language="Spanish" group-title="Other",Imperial TV
-https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8
 #EXTINF:-1 tvg-id="kezdu040VWzK7J" tvg-country="US" tvg-language="English" group-title="Other",In Depth with Graham Bensinger
 https://amg24822-amg24822c1-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg24822-amg24822c1-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="68sTYGa5g2FPmS" tvg-country="US" tvg-language="English" group-title="Other",In The Black Network
@@ -7081,6 +6989,8 @@ https://amg00276-amg00276c17-samsung-gb-3791.playouts.now.amagi.tv/playlist.m3u8
 https://pb-5kduxc2en4kdz.akamaized.net/Intervention_by_AE.m3u8
 #EXTINF:-1 tvg-id="8VadQ9bvVXyzrj" tvg-country="PE" tvg-language="Spanish" group-title="Other",Intuitiva TV
 https://video2.lhdserver.es/cableperu/live.m3u8
+#EXTINF:-1 tvg-id="OETM24DdxaHZfM" tvg-country="PY" tvg-language="Spanish" group-title="Other",Invasiva TV
+https://tv-omega-nine.vercel.app/hls/live.m3u8
 #EXTINF:-1 tvg-id="nghxgzY3C43fD2" tvg-country="US" tvg-language="" group-title="Other",ION Mystery
 https://pb-usmbvsgwcg8pc.akamaized.net/Ion_Mystery_US.m3u8
 #EXTINF:-1 tvg-id="zSgRIxf4rZgvt7" tvg-country="GR" tvg-language="Greek" group-title="Other",Ionian TV
@@ -7177,6 +7087,8 @@ https://d3kmrn2mstrnk5.cloudfront.net/f4acc9ba_daae_4ed0_b836_32126cead919/hls/p
 https://d50a1g0nh14ou.cloudfront.net/e91c6419_2e45_4f6c_a646_b912658d73b8/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="0obNTrGtjRCK4a" tvg-country="KE" tvg-language="English" group-title="Other",K24
 https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8
+#EXTINF:-1 tvg-id="jEz8z7hJnZMiQ7" tvg-country="GN" tvg-language="French" group-title="Other",Kaback TV
+https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 tvg-id="Hc9BzkwPyAWlrm" tvg-country="IN" tvg-language="Malayalam" group-title="Other",Kairali Arabia
 https://samitaorigin.tangotv.in/KAIRALIARABIA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="HL7SeuRMgwabYh" tvg-country="IN" tvg-language="Malayalam" group-title="Other",Kairali TV
@@ -7185,6 +7097,8 @@ https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
 #EXTINF:-1 tvg-id="MyUpErkkM1oQaZ" tvg-country="IN" tvg-language="Tamil" group-title="Other",Kalaignar TV
 https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
+#EXTINF:-1 tvg-id="dan8ztT52c5IUc" tvg-country="KE" tvg-language="English" group-title="Other",Kameme TV
+https://kamemetv.co.ke/hls/ktv.m3u8
 #EXTINF:-1 tvg-id="LhZndlIRjXe2MN" tvg-country="IL" tvg-language="Hebrew" group-title="Other",Kan 11
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ULadG4ZWgyGSE9" tvg-country="TR" tvg-language="Turkish" group-title="Other",Kanal 12
@@ -7291,8 +7205,6 @@ https://2-fss-2.streamhoster.com/pl_120/206858-4404552-1/playlist.m3u8
 https://2-fss-1.streamhoster.com/pl_122/206858-4405346-1/playlist.m3u8
 #EXTINF:-1 tvg-id="QKoQ4Vi60xOxy0" tvg-country="CA" tvg-language="English" group-title="Other",KQSL Channel 8
 https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8
-#EXTINF:-1 tvg-id="eDifINkplnvw0I" tvg-country="UG" tvg-language="English;Ganda" group-title="Other",KRC TV
-https://channels.ad-ug.com/live/ch03/index.m3u8
 #EXTINF:-1 tvg-id="qzZNSjkiuJlrH8" tvg-country="US" tvg-language="English" group-title="Other",KRIS-DT1
 https://amg01438-amg01438c15-vizio-us-10864.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="1vkifiAz0M09X4" tvg-country="GR" tvg-language="Greek" group-title="Other",Kriti TV
@@ -7300,7 +7212,7 @@ https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="0rOfbt6RknsYx2" tvg-country="US" tvg-language="English" group-title="Other",KRIV-DT1
 https://amg00488-foxdigital-amg00488c1-vizio-us-892.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox26houstonkriv-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="U3jna36QtbvUdt" tvg-country="US" tvg-language="English" group-title="Other",KSAZ-DT1
-https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="SwnFzi3VcoW7MC" tvg-country="US" tvg-language="English" group-title="Other",KSBY News San Louis Obispo CA
 https://amg01438-amg01438c17-vizio-us-10900.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UWOKSE73g6jYRt" tvg-country="BO" tvg-language="Spanish" group-title="Other",KSCE Vida Cristiana
@@ -7331,6 +7243,8 @@ https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 tvg-id="GNcGmADBjc6NVP" tvg-country="IQ" tvg-language="Kurdish" group-title="Other",Kurd Channel
 https://kurdchhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="9RdvwjYBwgdvbP" tvg-country="IQ" tvg-language="Arabic;Kurdish;Turkish" group-title="Other",Kurdistan TV
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="1dXe5ax8yeuJDo" tvg-country="AT" tvg-language="German" group-title="Other",Kurier TV
 https://schautv.mdn.ors.at/live/eds/kuriertv_hd/hls_nodrm/kuriertv_hd-nodrm.m3u8
 #EXTINF:-1 tvg-id="RCrPTSQMxm28NU" tvg-country="UA" tvg-language="Ukrainian" group-title="Other",Kus-Kus
@@ -7547,6 +7461,8 @@ https://v1.tustreaming.cl/margamargatv/index.m3u8
 https://d217xu4o9hejvm.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="s6et7OTRECsPuf" tvg-country="DO" tvg-language="Spanish" group-title="Other",Marka TV
 https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8
+#EXTINF:-1 tvg-id="Dh1GjkJ8Qo0h7C" tvg-country="DO" tvg-language="Spanish" group-title="Other",Marla Vision
+https://soportedvb.click:3877/live/merlavisionlive.m3u8
 #EXTINF:-1 tvg-id="1Xz5vVGYBMB8rb" tvg-country="CL" tvg-language="Spanish" group-title="Other",Mas Radio TV
 https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
 #EXTINF:-1 tvg-id="mpMb42nTV4BlZ2" tvg-country="GT" tvg-language="Spanish" group-title="Other",MAS TV
@@ -7617,10 +7533,6 @@ https://server2grupocam.com/megavision/MV/playlist.m3u8
 https://meialai.iptelevishion.com/meialai/2/index.m3u8
 #EXTINF:-1 tvg-id="kAe6ZeSL18s1wy" tvg-country="TR" tvg-language="Turkish" group-title="Other",Meltem TV
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
-#EXTINF:-1 tvg-id="oLXvhYRIcgw3Zr" tvg-country="TR" tvg-language="Turkish" group-title="Other",Mercan TV
-https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-#EXTINF:-1 tvg-id="Y7vYe1yqK0sxRF" tvg-country="KE" tvg-language="English" group-title="Other",MERU TV
-https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8
 #EXTINF:-1 tvg-id="UTqOJF9u8dQBzt" tvg-country="NL" tvg-language="Dutch" group-title="Other",MerweTV
 https://d2ycaxub5x98iw.cloudfront.net/nlpo/clr-nlpo/merwetv/index.m3u8
 #EXTINF:-1 tvg-id="4RxcyPtBPh6UEs" tvg-country="IN" tvg-language="Telugu" group-title="Other",Metro TV
@@ -7713,8 +7625,6 @@ https://d1uoaa28av70en.cloudfront.net/playlist.m3u8
 https://livestream.telvue.com/madrivervalleytv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="1PP0lSSKfc8ZP2" tvg-country="US" tvg-language="English" group-title="Other",MRVTV Channel 45
 https://livestream.telvue.com/madrivervalleytv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="WCr4jvkZrlLrp3" tvg-country="KH" tvg-language="Khmer" group-title="Other",MSJ TV
-https://live.msjtv.com/live/streams/playlist.m3u8
 #EXTINF:-1 tvg-id="h7fVQ1Zz52mYAQ" tvg-country="US" tvg-language="Persian" group-title="Other",MTC
 https://mtchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="av1TmyA06OQpHy" tvg-country="SK" tvg-language="Slovak" group-title="Other",MTR
@@ -7743,8 +7653,6 @@ https://restreamer.multicable.hn/memfs/3addf34d-2147-43f4-8cf0-dc021ec4fc09.m3u8
 https://restreamer.multicable.hn/memfs/298ac7d0-10a0-4a8f-8bff-cb82c98eabd5.m3u8
 #EXTINF:-1 tvg-id="Wnx3e3cfaEWnQP" tvg-country="HN" tvg-language="Spanish" group-title="Other",Multicable TV San Antonio
 https://restreamer.multicable.hn/memfs/f77566c6-2137-4447-96dd-4a5aa063a7fd.m3u8
-#EXTINF:-1 tvg-id="0ZOxE1UhD8M7M9" tvg-country="GT" tvg-language="Spanish" group-title="Other",Multivision Canal 3
-https://stream.digitalgt.com:3136/live/multivisionlive.m3u8
 #EXTINF:-1 tvg-id="YY7dAU666LVx7L" tvg-country="DE" tvg-language="German" group-title="Other",Munchen TV
 https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="t7B05OTAqzBmBx" tvg-country="CL" tvg-language="Spanish" group-title="Other",Mundos Lacustres TV
@@ -7785,16 +7693,12 @@ https://mumt05.tangotv.in/87NeALx2NANDIGHOSHATV/index.m3u8
 https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="xtsjDTWQEDQzAF" tvg-country="DO" tvg-language="Spanish" group-title="Other",Naranja TV
 https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8
-#EXTINF:-1 tvg-id="4YOpv1CYox1W50" tvg-country="DE" tvg-language="German" group-title="Other",Naruto Germany
-https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EZwR8j6rykcDkh" tvg-country="MK" tvg-language="Macedonian" group-title="Other",Nasa TV
 https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
 #EXTINF:-1 tvg-id="aml1OEV4otjL9H" tvg-country="US" tvg-language="English" group-title="Other",NASCAR Channel
 https://dzz957bqk62e8.cloudfront.net/NASCAR.m3u8
 #EXTINF:-1 tvg-id="GJqoGQwicVaUST" tvg-country="RO" tvg-language="Romanian" group-title="Other",Nasul TV
 https://live.nasul.tv/live/stream.m3u8
-#EXTINF:-1 tvg-id="J90fLlMOnbjdRr" tvg-country="US" tvg-language="Thai" group-title="Other",NAT TV
-https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="rs0GRPeH08tnwb" tvg-country="US" tvg-language="English" group-title="Other",Natick Public Access Channel
 https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="mnndhLxITdlhqU" tvg-country="RO" tvg-language="Romanian" group-title="Other",National 24 Plus
@@ -7973,6 +7877,8 @@ https://ss2.tvrdomi.com:1936/notisur/notisur/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
 #EXTINF:-1 tvg-id="S3xdfB3ITIz0Ai" tvg-country="RS" tvg-language="Serbian" group-title="Other",Nova
 https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
+#EXTINF:-1 tvg-id="XTcUxyWVcARq7e" tvg-country="RO" tvg-language="Romanian" group-title="Other",Nova TV Brasov
+https://xpander.ro:2026/live/nova/playlist.m3u8
 #EXTINF:-1 tvg-id="Vh9socsPEyg6Ly" tvg-country="IT" tvg-language="English;Italian" group-title="Other",Nove
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="5MEwejw6j69n9k" tvg-country="US" tvg-language="Spanish" group-title="Other",Novelas Turcas
@@ -7983,8 +7889,6 @@ https://amg00658-amg00658c99-vizio-us-7344.playouts.now.amagi.tv/playlist.m3u8
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 #EXTINF:-1 tvg-id="kTuIaBZvnaLqV1" tvg-country="FR" tvg-language="French" group-title="Other",NOVO19
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="a3tM5au4kJNioz" tvg-country="KZ" tvg-language="Kazakh" group-title="Other",Novoe televidenie
-https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
 #EXTINF:-1 tvg-id="10csDT7U0NTFVe" tvg-country="RS" tvg-language="Serbian" group-title="Other",Novosadska TV
 https://live.novosadska.tv/hls/mystream.m3u8
 #EXTINF:-1 tvg-id="9JfMUyW3Js7KeX" tvg-country="IL" tvg-language="Hebrew" group-title="Other",Now 14
@@ -8185,8 +8089,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 https://d29rvfbwwm1vce.cloudfront.net/scheduler/scheduleMaster/459.m3u8
 #EXTINF:-1 tvg-id="yMr7GqgbK0W0MC" tvg-country="US" tvg-language="English" group-title="Other",OUTflix Movies
 https://amg00375-amg00375c29-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00375-amg00375c29-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-id="HxsHxTV92v3WvN" tvg-country="PY" tvg-language="Spanish" group-title="Other",Oviedo TV
-https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8
 #EXTINF:-1 tvg-id="GSLtzNCIyVPgcd" tvg-country="DO" tvg-language="Spanish" group-title="Other",OxiTV
 https://5790d294af2dc.streamlock.net/oxitv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="4C3gMyaIqWiPj3" tvg-country="PE" tvg-language="Spanish" group-title="Other",Ozono TV
@@ -8217,8 +8119,6 @@ https://parshls.wns.live/hls/stream.m3u8
 https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 tvg-id="BlTywFeWU5FjrX" tvg-country="US" tvg-language="English" group-title="Other",Pawn Stars
 https://pb-jo4rx96uyjcxx.akamaized.net/v1/aenetworks_pawnstars_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="troXVuExuiRqrq" tvg-country="US" tvg-language="Dari;Pashto" group-title="Other",Payam-e-Afghan TV
-https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8
 #EXTINF:-1 tvg-id="5DO8ONOyVLghIc" tvg-country="US" tvg-language="Persian" group-title="Other",PBC Tapesh TV
 https://iptv.tapesh.tv/tapesh/playlist.m3u8
 #EXTINF:-1 tvg-id="tPZnnHIog95Jx2" tvg-country="US" tvg-language="English" group-title="Other",PBS Digital Studios
@@ -8359,16 +8259,24 @@ https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 https://stream.ottlive.co.in/ptccanada/index.m3u8
 #EXTINF:-1 tvg-id="4frDgMPDz0NOom" tvg-country="BO" tvg-language="Spanish" group-title="Other",PTV
 https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8
+#EXTINF:-1 tvg-id="L0dEIQTJzvEZO6" tvg-country="ES" tvg-language="Spanish" group-title="Other",PTV Cordoba
+https://streamer.zapitv.com/PTV_CORDOBA/index.m3u8
 #EXTINF:-1 tvg-id="yY6SWwTtLHUCOQ" tvg-country="PK" tvg-language="Urdu" group-title="Other",PTV Global
 https://live.msnetworks.net/ptv-global/master.m3u8
+#EXTINF:-1 tvg-id="wyi6TV1fm0mxaX" tvg-country="ES" tvg-language="Spanish" group-title="Other",PTV Granada
+https://streamer.zapitv.com/PTV-granada/index.m3u8
 #EXTINF:-1 tvg-id="dmEtpNLt4y4Qyp" tvg-country="PK" tvg-language="Urdu" group-title="Other",PTV Home
 https://live.msnetworks.net/ptv-home/master.m3u8
+#EXTINF:-1 tvg-id="6Cliy0YRCsxozG" tvg-country="ES" tvg-language="Spanish" group-title="Other",PTV Linares
+https://streamer.zapitv.com/ptv-linarez/index.m3u8
+#EXTINF:-1 tvg-id="awdi4zyBaZyzdT" tvg-country="ES" tvg-language="Spanish" group-title="Other",PTV Malaga
+https://streamer.zapitv.com/PTV-malaga/index.m3u8
+#EXTINF:-1 tvg-id="dZdJcGwwUlFFBA" tvg-country="ES" tvg-language="Spanish" group-title="Other",PTV Sevilla
+https://streamer.zapitv.com/PTV_sevilla/index.m3u8
 #EXTINF:-1 tvg-id="Zd6DWELNeD7fNL" tvg-country="CL" tvg-language="Spanish" group-title="Other",Pucon TV
-https://pantera1-100gb-cl-movistar.dps.live/pucontv/pucontv.smil/playlist.m3u8
+https://redirector.dps.live/hls/pucontv/playlist.m3u8
 #EXTINF:-1 tvg-id="6yK7rD2LKikhPv" tvg-country="FR" tvg-language="French" group-title="Other",Puissance TV
 https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
-#EXTINF:-1 tvg-id="ggkBalQqNc86oy" tvg-country="ID" tvg-language="Indonesian" group-title="Other",Puja TV Aceh
-https://pujatv.siar.us/live/pujatv.m3u8
 #EXTINF:-1 tvg-id="HCuXiJRBY0QrpX" tvg-country="PL" tvg-language="Polish" group-title="Other",Puls 2
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-id="RaAuUrd4DsoNBL" tvg-country="AU" tvg-language="English" group-title="Other",Pulse
@@ -8379,6 +8287,8 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-pulse-samsu
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
 #EXTINF:-1 tvg-id="MUGH45wnKxFBS7" tvg-country="ES" tvg-language="Spanish" group-title="Other",Punt 3
 https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
+#EXTINF:-1 tvg-id="gD8b6UqLHFJhPd" tvg-country="DO" tvg-language="Spanish" group-title="Other",Punto TV Digital 40
+https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8
 #EXTINF:-1 tvg-id="4tM2R2nWCTk4RV" tvg-country="HN" tvg-language="Spanish" group-title="Other",Puringla TV
 https://stmv2.srvif.com/puringla/puringla/playlist.m3u8
 #EXTINF:-1 tvg-id="yQP21gjr5nH5Wg" tvg-country="EC" tvg-language="Spanish" group-title="Other",Puruwa TV
@@ -8417,8 +8327,6 @@ https://stream.ottlive.co.in/rplusgold/index.m3u8
 https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="5xY9cw7ypbOud1" tvg-country="AT" tvg-language="German" group-title="Other",R9
 https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="dDn4lSZg9HGccz" tvg-country="BO" tvg-language="Spanish" group-title="Other",RA Television
-https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8
 #EXTINF:-1 tvg-id="fOSUi9hkZeTBQ3" tvg-country="UK" tvg-language="English" group-title="Other",Rabbids Invasion
 https://dikkyk1ckkhzq.cloudfront.net/RabiddsInvasion_GB.m3u8
 #EXTINF:-1 tvg-id="9JZ4UqqwVKR4gW" tvg-country="US" tvg-language="English" group-title="Other",Rachael Ray Presents
@@ -8473,8 +8381,6 @@ https://tvdatta.com:3991/live/guairatvlive.m3u8
 https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="uMIh7eDq4J69dP" tvg-country="BO" tvg-language="Spanish" group-title="Other",Radio Kollasuyo
 https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8
-#EXTINF:-1 tvg-id="OPWUaOk2V7zsOP" tvg-country="BO" tvg-language="Spanish" group-title="Other",Radio Mega TV Amazonia
-https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8
 #EXTINF:-1 tvg-id="tZZIrq25t0jwoj" tvg-country="BY" tvg-language="Belarusian;Russian" group-title="Other",Radio Mir
 https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Fmm6kG9Rsl85sE" tvg-country="IT" tvg-language="Italian" group-title="Other",Radio Norba TV
@@ -8503,12 +8409,6 @@ https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
 https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8
 #EXTINF:-1 tvg-id="vwVV88p4oCjCFy" tvg-country="HR" tvg-language="Croatian" group-title="Other",Radio Televizija Banovina
 https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-id="wyglbGJXWbBKjH" tvg-country="GP" tvg-language="French" group-title="Other",Radio TV Basse-Terre
-https://vdo.ssl-stream.com:3412/stream/play.m3u8
-#EXTINF:-1 tvg-id="5l0fINLf3yaxrw" tvg-country="BO" tvg-language="Spanish" group-title="Other",Radio TV Mega
-https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8
-#EXTINF:-1 tvg-id="o8u7ny6YCkwvWq" tvg-country="CL" tvg-language="Spanish" group-title="Other",Radio UNIACC
-https://scl.edge.grupoz.cl/uniaccastream/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Fo7DN1X7oyXYal" tvg-country="CL" tvg-language="Spanish" group-title="Other",Radio Universal
 https://videostream.chileservidores.com:8081/universal/index.m3u8
 #EXTINF:-1 tvg-id="Hx90u1anKdO6J6" tvg-country="AR" tvg-language="Spanish" group-title="Other",Radio UP
@@ -8643,6 +8543,8 @@ https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3
 https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 #EXTINF:-1 tvg-id="73U70IdSqhsawL" tvg-country="RU" tvg-language="Russian" group-title="Other",Red Line
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:-1 tvg-id="cT3tvdNSAy3ioO" tvg-country="DO" tvg-language="Spanish" group-title="Other",Red Social Codi TV
+https://stream.procalive.com/red-social-codi/index.m3u8
 #EXTINF:-1 tvg-id="xVqW7TFhiaRWy0" tvg-country="EC" tvg-language="Spanish" group-title="Other",Red TVE Ventanas
 https://s2.tvdatta.com:3825/live/redtvelive.m3u8
 #EXTINF:-1 tvg-id="F3BYfjJnpkzbsO" tvg-country="BO" tvg-language="Spanish" group-title="Other",Red Uno
@@ -8665,8 +8567,6 @@ https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3
 https://ms02.w24.at/R9Partner/rts.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="XcPehwc2847FMp" tvg-country="PY" tvg-language="Spanish" group-title="Other",Regional TV Yaguaron
 https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
-#EXTINF:-1 tvg-id="ovRMPx83g3iuQp" tvg-country="IT" tvg-language="Italian" group-title="Other",Rei TV
-https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8
 #EXTINF:-1 tvg-id="ozSzQOoi5TVpjb" tvg-country="RU" tvg-language="Russian" group-title="Other",REN TV
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 #EXTINF:-1 tvg-id="pnGJggUdajYfof" tvg-country="IN" tvg-language="Assamese" group-title="Other",Rengoni
@@ -8675,8 +8575,6 @@ https://mumt05.tangotv.in/87NeALx2RENGONI/index.m3u8
 https://streamrd.cloud:5443/LiveApp/streams/J3E3REmLNBzirS9A10575071547538.m3u8
 #EXTINF:-1 tvg-id="Bh84z57kxBjP95" tvg-country="PY" tvg-language="Spanish" group-title="Other",Republica TV
 https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8
-#EXTINF:-1 tvg-id="BxmKon0ZujiiDI" tvg-country="GH" tvg-language="English" group-title="Other",Resurrection TV
-https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
 #EXTINF:-1 tvg-id="eYwyGDu2uBi4Eo" tvg-country="IT" tvg-language="Italian" group-title="Other",Rete 4
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="uKcz1DD55WZ1MI" tvg-country="IT" tvg-language="Italian" group-title="Other",Rete 55
@@ -8773,8 +8671,6 @@ https://rta-tv.akamaized.net/live/SD/RTA-2/RTA/RTA-2.m3u8
 https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8
 #EXTINF:-1 tvg-id="yr5JBg5lH2xLw3" tvg-country="IT" tvg-language="Italian" group-title="Other",RTC Telecalabria
 https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="7RmFyrjQEfTQLH" tvg-country="CL" tvg-language="Spanish" group-title="Other",RTC Television
-https://scl.edge.grupoz.cl/rtcstreaming/live/playlist.m3u8
 #EXTINF:-1 tvg-id="fY95vrYP3HAi8i" tvg-country="HK" tvg-language="Chinese" group-title="Other",RTHK TV 31
 https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 #EXTINF:-1 tvg-id="n3OYO4UHAtEIt1" tvg-country="XK" tvg-language="Albanian" group-title="Other",RTK 3
@@ -8807,8 +8703,6 @@ https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/chunklist.m3u8
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
 #EXTINF:-1 tvg-id="y0L2gqmk53MfUg" tvg-country="US" tvg-language="English" group-title="Other",RTR Planeta USA
 https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8
-#EXTINF:-1 tvg-id="V8QFLQrHQiMeTN" tvg-country="BA" tvg-language="Serbian" group-title="Other",RTRS plus
-https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
 #EXTINF:-1 tvg-id="SaGLTOGoC0bQPx" tvg-country="EC" tvg-language="Spanish" group-title="Other",RTRTV
 https://tv3ecuador.site/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="1GJmASUKkNbD3d" tvg-country="RS" tvg-language="Serbian" group-title="Other",RTS Svet
@@ -9041,6 +8935,8 @@ https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20
 https://videoserver.tmcreativos.com:2020/hls/selvatv/selvatv.m3u8
 #EXTINF:-1 tvg-id="73xSFKpT68qZuL" tvg-country="TR" tvg-language="Turkish" group-title="Other",Semerkand TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="mccZus5n9QRLxX" tvg-country="US" tvg-language="Spanish" group-title="Other",Semillitas TV
+https://streaming.onnethn.com/SEMILLITAS/index.m3u8
 #EXTINF:-1 tvg-id="cFQi4ufWGZkS8a" tvg-country="CO" tvg-language="Spanish" group-title="Other",Senal Colombia
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Ou96WQecpf45yL" tvg-country="DO" tvg-language="Spanish" group-title="Other",Senal Digital TV
@@ -9181,8 +9077,6 @@ https://stream.kdlc.click/hls/0/stream.m3u8
 https://d2awq8rdysdj3u.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="6LPOsj4meN6QE4" tvg-country="RU" tvg-language="Russian" group-title="Other",Smotrim 100% Serial
 https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
-#EXTINF:-1 tvg-id="pJu6TwMXSbyJfF" tvg-country="ID" tvg-language="Indonesian" group-title="Other",SMTV
-https://e.siar.us/live/smtv.m3u8
 #EXTINF:-1 tvg-id="0VsTkNT1aPTgCg" tvg-country="UK" tvg-language="English" group-title="Other",Smurf TV
 https://d144py1prrd7ns.cloudfront.net/smrfe.m3u8
 #EXTINF:-1 tvg-id="OsYebOtVABr4xl" tvg-country="GT" tvg-language="Spanish" group-title="Other",Sol TV
@@ -9197,8 +9091,6 @@ https://sproxy.solotv.cl/hls/live/fhd.m3u8
 https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8
 #EXTINF:-1 tvg-id="8szgaxbEMvvVbh" tvg-country="SV" tvg-language="Spanish" group-title="Other",SolTV (SV)
 https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
-#EXTINF:-1 tvg-id="Hf8hQXiCJxWSk6" tvg-country="VE" tvg-language="Spanish" group-title="Other",Somos TV
-https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
 #EXTINF:-1 tvg-id="RUdPhPK7LBkD8f" tvg-country="AZ" tvg-language="Azerbaijani" group-title="Other",Son Umid TV
 https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
 #EXTINF:-1 tvg-id="2a4TaziG3BVDVo" tvg-country="UK" tvg-language="English" group-title="Other",Sonic The Hedgehog (UK)
@@ -9213,8 +9105,6 @@ https://live.obslivestream.com/sonoondatv/index.m3u8
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="UNdDkThDUTzPaN" tvg-country="US" tvg-language="Spanish" group-title="Other",Sony One Dramon
 https://d1zt9t8ot2vk4.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="rZfnfgO93XkAdZ" tvg-country="CO" tvg-language="Spanish" group-title="Other",Soona TV
-https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 #EXTINF:-1 tvg-id="hLgIEQAqf1wcoc" tvg-country="IT" tvg-language="Italian" group-title="Other",Sophia TV
 https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="JaVEBZI59FJaVc" tvg-country="DE" tvg-language="Spanish" group-title="Other",Sophia TV Espanol
@@ -9235,8 +9125,6 @@ https://amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv/playli
 https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 tvg-id="BRez4ATVQskauI" tvg-country="US" tvg-language="English" group-title="Other",Spark TV Light & Love
 https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8
-#EXTINF:-1 tvg-id="za6KpDi86ZZAJu" tvg-country="BO" tvg-language="Spanish" group-title="Other",SPC Canal 15
-https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
 #EXTINF:-1 tvg-id="gDodl4p4XtqZfW" tvg-country="US" tvg-language="English" group-title="Other",Speed Sport 1
 https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="c5a2LfkYZW8M0J" tvg-country="US" tvg-language="English" group-title="Other",Sports First
@@ -9249,8 +9137,6 @@ https://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="1ZM06sH6oCpVKN" tvg-country="IN" tvg-language="Bengali" group-title="Other",Sristi TV
 https://stream.ottlive.co.in/sristitv/index.m3u8
-#EXTINF:-1 tvg-id="0cfFq7pSzUjjN2" tvg-country="ID" tvg-language="Indonesian" group-title="Other",Sriwijaya TV
-https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 #EXTINF:-1 tvg-id="Sey5sFeH4sTPhh" tvg-country="FI" tvg-language="Finnish" group-title="Other",STAR Channel
 https://live-fi.tvkaista.net/star-channel/live.m3u8
 #EXTINF:-1 tvg-id="ig8Heof5b0HbF8" tvg-country="ID" tvg-language="Indonesian;Sundanese" group-title="Other",Stara TV Bandung
@@ -9383,8 +9269,6 @@ https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8
 https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8
 #EXTINF:-1 tvg-id="nBCtUGxdm8WZSP" tvg-country="CO" tvg-language="Spanish" group-title="Other",Suram TV
 https://us.streaminghd.cl/suramtv/index.m3u8
-#EXTINF:-1 tvg-id="ElMOzKMmZlOwFg" tvg-country="ID" tvg-language="Indonesian" group-title="Other",Surau TV
-https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
 #EXTINF:-1 tvg-id="0lsAbqAvTxwdm8" tvg-country="CL" tvg-language="Spanish" group-title="Other",Surena TV
 https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8
 #EXTINF:-1 tvg-id="Equ2Sdy5orU6N9" tvg-country="US" tvg-language="English" group-title="Other",Surfing+
@@ -9519,14 +9403,10 @@ https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
 https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="WGWUmnJfhL9zLk" tvg-country="DO" tvg-language="Spanish" group-title="Other",Tele Azul
 https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8
-#EXTINF:-1 tvg-id="8lg7qT7CxxMwKe" tvg-country="DO" tvg-language="Spanish" group-title="Other",Tele Dajabon TV
-https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8
 #EXTINF:-1 tvg-id="mzkD1KJ9Z1iIYV" tvg-country="IT" tvg-language="Italian" group-title="Other",Tele Liguria Sud
 https://5f22d76e220e1.streamlock.net/tls/tls/playlist.m3u8
 #EXTINF:-1 tvg-id="mODsZ0uywreKXA" tvg-country="BE" tvg-language="French" group-title="Other",Tele MB
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
-#EXTINF:-1 tvg-id="HgBlAsHZW8C65f" tvg-country="CO" tvg-language="Spanish" group-title="Other",Tele Mocoa Canal 10
-https://live.amelbatv.co:81/telemocoalive/index.m3u8
 #EXTINF:-1 tvg-id="mGJ98RjUwsSmmv" tvg-country="DO" tvg-language="Spanish" group-title="Other",Tele Ola 44
 https://teleola.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="GDYOZZhpgVBRgV" tvg-country="IT" tvg-language="Italian" group-title="Other",Tele One 16
@@ -9945,8 +9825,6 @@ https://tv1.cloudcdn.bg/temp/livestream.m3u8
 https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="rKCjw7q21G4IO1" tvg-country="AT" tvg-language="German" group-title="Other",TV 1 Oberosterreich
 https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8
-#EXTINF:-1 tvg-id="3VRJhC7H6r6p81" tvg-country="DO" tvg-language="Spanish" group-title="Other",TV 10 San Juan
-https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8
 #EXTINF:-1 tvg-id="TGMLWTxBfujR39" tvg-country="GR" tvg-language="Greek" group-title="Other",TV 100
 https://gwebstream.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="5CjZFMDNv0Sm61" tvg-country="DK" tvg-language="Danish" group-title="Other",TV 2/Bornholm
@@ -10017,8 +9895,6 @@ https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
 https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 #EXTINF:-1 tvg-id="4lRmmKh0IB2m5u" tvg-country="IT" tvg-language="Italian" group-title="Other",TV Campane 1
 https://eu1.servers10.com:8081/8032/index.m3u8
-#EXTINF:-1 tvg-id="CrbLDK4J6DlzaV" tvg-country="AR" tvg-language="Spanish" group-title="Other",TV Canal 72
-https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
 #EXTINF:-1 tvg-id="1z2nJHij72nN8A" tvg-country="PY" tvg-language="Spanish" group-title="Other",TV Canindeyu
 https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 #EXTINF:-1 tvg-id="I9RxXIiA73hzpZ" tvg-country="BR" tvg-language="Portuguese" group-title="Other",TV Caravelas
@@ -10185,8 +10061,6 @@ https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8
 https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="NKuKjDs9z9rYim" tvg-country="BG" tvg-language="Bulgarian" group-title="Other",TV Spravedliva Bulgariya
 https://tv.tvsb.bg/112.m3u8
-#EXTINF:-1 tvg-id="3SFbEQ5XiHL1nO" tvg-country="BR" tvg-language="Portuguese" group-title="Other",TV Sul Bahia
-https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Y3sTV1ejuknKgG" tvg-country="CR" tvg-language="Spanish" group-title="Other",TV Sur Canal 14
 https://k20.usastreams.com:8081/tvsur/index.m3u8
 #EXTINF:-1 tvg-id="K7EjioStSyXmA8" tvg-country="XK" tvg-language="Albanian" group-title="Other",TV Syri
@@ -10255,8 +10129,6 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="fIS8sGKNQMXO8C" tvg-country="PE" tvg-language="Spanish" group-title="Other",TVenLinea
 https://srt.tvdatta.com/tvenlinea/index.m3u8
-#EXTINF:-1 tvg-id="1ek3W8mvyYSFj7" tvg-country="VE" tvg-language="Spanish" group-title="Other",TVes
-https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8
 #EXTINF:-1 tvg-id="VeYlG30XlIsnoQ" tvg-country="ES" tvg-language="Galician" group-title="Other",TVG Mira Radio Galega
 https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ZLXArsAwZ4HS4v" tvg-country="ES" tvg-language="Galician" group-title="Other",TVG2
@@ -10277,8 +10149,6 @@ https://air.tvk6.ru/tvk24/playlist.m3u8
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
 #EXTINF:-1 tvg-id="XdOMLij5yy08uC" tvg-country="VE" tvg-language="Spanish" group-title="Other",TVM para ti
 https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
-#EXTINF:-1 tvg-id="SvxVihPWIwGBzR" tvg-country="DO" tvg-language="Spanish" group-title="Other",TVN
-https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
 #EXTINF:-1 tvg-id="nlI368e0cOjYyt" tvg-country="CO" tvg-language="Spanish" group-title="Other",TVN Global
 https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
 #EXTINF:-1 tvg-id="XvuJoSDFPUMMIb" tvg-country="BR" tvg-language="Portuguese" group-title="Other",TVNBN
@@ -10529,10 +10399,8 @@ https://hls.uvagut.tv/hls/uvagut/playlist.m3u8
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
 #EXTINF:-1 tvg-id="pdGlkzuQkXlPIE" tvg-country="UK" tvg-language="English" group-title="Other",V2BEAT
 https://abr.de1se01.v2beat.live/playlist.m3u8
-#EXTINF:-1 tvg-id="8kq1Mm3sZqGDrk" tvg-country="VE" tvg-language="Spanish" group-title="Other",Vale TV
-https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
 #EXTINF:-1 tvg-id="wzyqTurviL28JV" tvg-country="DO" tvg-language="Spanish" group-title="Other",Valle Nuevo TV
-https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8
+https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8
 #EXTINF:-1 tvg-id="mlgoSlhCaHQLXs" tvg-country="DO" tvg-language="Spanish" group-title="Other",Vallevision
 https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8
 #EXTINF:-1 tvg-id="k9r9pRcgF9xLip" tvg-country="IT" tvg-language="Italian" group-title="Other",Value 24 TV
@@ -10557,8 +10425,6 @@ https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-id="IKMYFInzhM8nN6" tvg-country="ES" tvg-language="Spanish" group-title="Other",Ventdelnord TV
 https://ventdelnord.tv:8080/hls/directe.m3u8
-#EXTINF:-1 tvg-id="AmiFkXyyhlLrz0" tvg-country="CO" tvg-language="Spanish" group-title="Other",Veo Televisión
-https://movil.ejeserver.com/live/veotv.m3u8
 #EXTINF:-1 tvg-id="baPvUzzfHutjpv" tvg-country="VE" tvg-language="Spanish" group-title="Other",Vepaco TV
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 #EXTINF:-1 tvg-id="OxKKq3S3gJT9m8" tvg-country="LK" tvg-language="Tamil" group-title="Other",Verbum TV
@@ -10889,8 +10755,6 @@ https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-wickedtunanl-samsungnl/playlist.m3u8
 #EXTINF:-1 tvg-id="a70tGgKnt6OXwc" tvg-country="UK" tvg-language="English" group-title="Other",Wicked Tuna (UK)
 https://amg00353-amg00353c25-rakuten-us-4896.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="tPfKuH6MuWvATT" tvg-country="US" tvg-language="English" group-title="Other",Wicked Tuna (US)
-https://amg00353-amg00353c55-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="QB9QqJ3GnR2vau" tvg-country="DE" tvg-language="German" group-title="Other",Wicked Tuna Germany
 https://amg00353-amg00353c28-rakuten-us-4895.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="kNn8QKGmWQW9iZ" tvg-country="US" tvg-language="English" group-title="Other",Wild Nature
@@ -11291,6 +11155,8 @@ https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="2iEMu7y7Pfmad9" tvg-country="UK" tvg-language="Arabic" group-title="Education",Al Hiwar TV
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HHV5a8cn94GYcS" tvg-country="QA" tvg-language="Arabic" group-title="Religious",Al Maaref TV
+https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 #EXTINF:-1 tvg-id="gUNShL4GZ5DwVP" tvg-country="SA" tvg-language="Arabic" group-title="Religious",Al Quran Al Kareem TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="TsXIocQtovCVbO" tvg-country="SA" tvg-language="Arabic" group-title="Religious",Al Sunnah Al Nabawiyah TV
@@ -11299,8 +11165,6 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="sVMuojFlIFBAT6" tvg-country="IR" tvg-language="Arabic" group-title="Religious",Al Wilayah
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
-#EXTINF:-1 tvg-id="ja6EElPa0r06Pj" tvg-country="US" tvg-language="Arabic" group-title="Religious",Al-Fady TV
-https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SJ1fJzR4YH5Qub" tvg-country="LB" tvg-language="Arabic" group-title="Religious",Al-Iman TV
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FjdLgphriWW4if" tvg-country="IR" tvg-language="Arabic" group-title="Religious",Al-Kawthar TV
@@ -11401,8 +11265,6 @@ https://janya-digimix.akamaized.net/vglive-sk-351398/spanish/ngrp:angelspanish_a
 https://video.angelustv.ro/hls/angelustv.m3u8
 #EXTINF:-1 tvg-id="sqyRj6w6s9a5QQ" tvg-country="FR" tvg-language="French" group-title="Education",Animaux
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="9UqseJeoJNwuVC" tvg-country="RO" tvg-language="Romanian" group-title="Lifestyle",Antena Monden
-https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
 #EXTINF:-1 tvg-id="JCWWRhLukw4B80" tvg-country="RU" tvg-language="Russian" group-title="Classic",ANTENNA 70s Movies
 https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1 tvg-id="7fJUS6VRz3HlH8" tvg-country="RU" tvg-language="Russian" group-title="Classic",ANTENNA 80s Movies
@@ -11450,11 +11312,13 @@ https://d2gvyg6lvauoko.cloudfront.net/230226/awakeningtv/playlist.m3u8?hdnts=st=
 #EXTINF:-1 tvg-id="fqfQKoEhlChzXk" tvg-country="IN" tvg-language="Hindi" group-title="Lifestyle",Ayush Next Communication Network
 https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8
 #EXTINF:-1 tvg-id="BdWu9IrQ3fzNGW" tvg-country="IN" tvg-language="Kannada" group-title="Lifestyle",Ayush TV
-https://cdn.pishow.tv/ott/live/221/master.m3u8
+https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8
 #EXTINF:-1 tvg-id="YD8ihVxcEILfkx" tvg-country="CA" tvg-language="Bengali" group-title="Religious",Azan TV
 https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
 #EXTINF:-1 tvg-id="Lf0TbONPFvV7s7" tvg-country="BH" tvg-language="Arabic" group-title="Religious",Bahrain Quran
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
+#EXTINF:-1 tvg-id="sdiObwInEYoWku" tvg-country="AW" tvg-language="Dutch;Papiamento" group-title="Culture",Balchi TV
+https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Pkjc3NERB4CaPa" tvg-country="BE" tvg-language="French" group-title="Culture",BAM-TV
 https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-id="pVooxzCC6qiR4C" tvg-country="US" tvg-language="English" group-title="Education",BATV Educational Channel
@@ -11599,8 +11463,6 @@ https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmd
 https://6110f70ea8d0e.streamlock.net/1689/1689/playlist.m3u8
 #EXTINF:-1 tvg-id="tHu1Wqu4FkVfeh" tvg-country="US" tvg-language="English" group-title="Legislative",Capital City Connection Montgomery
 https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="4q1ZZQLc1olL3d" tvg-country="KE" tvg-language="English" group-title="Religious",Capuchin TV
-https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8
 #EXTINF:-1 tvg-id="GaSNM7SrKR7Cic" tvg-country="JM" tvg-language="English" group-title="Religious",Caribbean Gospel TV
 https://25466019af9b7aed.servers.dvcloud.tv/hls/iptv_providers/fhvtgifbqbcjp0g19mdd76t18tpalu4k.m3u8
 #EXTINF:-1 tvg-id="QC8pTSBTg6jcWk" tvg-country="US" tvg-language="English" group-title="Auto",Cars.TV
@@ -11715,8 +11577,6 @@ https://cnbc-live.akamaized.net/cnbc/master.m3u8
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="DdROsd1Q2nYJRU" tvg-country="IN" tvg-language="Gujarati" group-title="Business",CNBC Bajar
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="36LGsN10vhXMQ7" tvg-country="UK" tvg-language="English" group-title="Business",CNBC Europe
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="mEIRNL8QzgtqGN" tvg-country="IN" tvg-language="English" group-title="Business",CNBC TV18
 https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="9LN6MzHXKTHs5F" tvg-country="IN" tvg-language="English" group-title="Business",CNBC TV18 Prime HD
@@ -11991,8 +11851,6 @@ https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="kxhdttjwNYioi6" tvg-country="HU" tvg-language="Hungarian" group-title="Religious",EWTN/Bonum TV
 https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
-#EXTINF:-1 tvg-id="g2oDIGkwBMwsy6" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Extrema TV
-https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="i1YBv1IdqjF0o2" tvg-country="LK" tvg-language="Tamil" group-title="Religious",Fahada TV Tamil
 https://fahada-tv.aktharcrash.workers.dev/fahada-tv.m3u8
 #EXTINF:-1 tvg-id="FGpMp0EUe8V0jg" tvg-country="ZA" tvg-language="English" group-title="Religious",Faith Africa
@@ -12175,8 +12033,6 @@ https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/hillsboroughcounty/G2155_002/playlist.
 https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="toP9bA6lMhuICL" tvg-country="IN" tvg-language="Telugu" group-title="Religious",Hindu Dharmam
 https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
-#EXTINF:-1 tvg-id="5lk4jRIz7MHSbE" tvg-country="US" tvg-language="Hmong;Vietnamese" group-title="Culture",Hmong Star TV
-https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="g07HYkIFcgQ1r4" tvg-country="US" tvg-language="Hmong;Vietnamese" group-title="Culture",Hmong TV Network
 https://livefta.malimarcdn.com/ftaedge00/cvabroadcasting.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="f4STSe9tgyRVf3" tvg-country="UK" tvg-language="English" group-title="Lifestyle",Hobby Maker
@@ -12259,8 +12115,6 @@ https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
 #EXTINF:-1 tvg-id="9NYf5msdVIxgC1" tvg-country="MX" tvg-language="Spanish" group-title="Education",ILCE Canal 15 Summa Saberes
 https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
-#EXTINF:-1 tvg-id="WDEjDpDWifIyr0" tvg-country="LK" tvg-language="Tamil" group-title="Culture",Imai TV
-https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
 #EXTINF:-1 tvg-id="y9fcNWUvgSqvX9" tvg-country="CH" tvg-language="German" group-title="Religious",Immaculata TV
 https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60dc59876.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="puMweHvpz4B7Uc" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Impact Channel
@@ -12287,8 +12141,6 @@ https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
 #EXTINF:-1 tvg-id="dvi5BngvMWtVuo" tvg-country="SA" tvg-language="Arabic;English;French" group-title="Religious",Iqraa Quran
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1 tvg-id="HZTvc09dQotF6t" tvg-country="CL" tvg-language="Spanish" group-title="Religious",ISA TV
-https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TMPf8JDBp6GsA1" tvg-country="IN" tvg-language="Hindi" group-title="Religious",Ishwar Bhakti TV
 https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8
 #EXTINF:-1 tvg-id="Kqr3JHbCw7DAtR" tvg-country="BR" tvg-language="Portuguese" group-title="Education",ISTV
@@ -12421,6 +12273,8 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="30bfOGEz7cdNL8" tvg-country="FR" tvg-language="French" group-title="Legislative",LCP
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="hNA8RP7NoiPpEi" tvg-country="BJ" tvg-language="French" group-title="Business",Le Nouveau Manager TV
+https://lnmlive.com/live/lnmtv.m3u8
 #EXTINF:-1 tvg-id="NLIFoRpmAx5nwO" tvg-country="SV" tvg-language="Spanish" group-title="Legislative",Legislative Assembly of El Salvador
 https://streaming.asamblea.gob.sv/hls/plenariahd.m3u8
 #EXTINF:-1 tvg-id="I6uCCfd71b4oev" tvg-country="CA" tvg-language="English;French" group-title="Legislative",Legislative Assembly of Ontario
@@ -12562,7 +12416,7 @@ https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
 #EXTINF:-1 tvg-id="WgDLSvRCwR5C8v" tvg-country="SL" tvg-language="English" group-title="Religious",Mercy TV (SL)
 https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/bff8bd53-ee89-2c76-6a51-95a0003f7d96/master.m3u8
 #EXTINF:-1 tvg-id="DRnzkzRdJtNM9M" tvg-country="IN" tvg-language="Hindi" group-title="Religious",MH One Shraddha
-https://fta.ektv.in/live/344/master.m3u8
+https://mumt01.tangotv.in/O5aw8Zn3MHONESHRADDHA/index.m3u8
 #EXTINF:-1 tvg-id="STwulc3g4syrfQ" tvg-country="CY" tvg-language="English" group-title="Religious",Middle East TV
 https://content.uplynk.com/channel/9d35b73c264946d5945db6cdff26336e.m3u8
 #EXTINF:-1 tvg-id="tqCNZa0HLCee0u" tvg-country="US" tvg-language="English" group-title="Education",Midpen Media Center Channel 28
@@ -12707,8 +12561,6 @@ https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8
 https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BpAwuuECtBXjjx" tvg-country="IE" tvg-language="Irish" group-title="Legislative",Oireachtas TV
 https://oirtv.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="kBJPIvFNSLMLmy" tvg-country="IE" tvg-language="English" group-title="Legislative",Oireachtas TV Committee Room 1
-https://cr1.oireachtas.ie/hls.m3u8
 #EXTINF:-1 tvg-id="xbtLZ1yrCNt8sw" tvg-country="IE" tvg-language="English" group-title="Legislative",Oireachtas TV Committee Room 2
 https://cr2.oireachtas.ie/hls.m3u8
 #EXTINF:-1 tvg-id="ilLJLqtqjz93Es" tvg-country="IE" tvg-language="English" group-title="Legislative",Oireachtas TV Committee Room 3
@@ -12903,6 +12755,8 @@ https://live.tvcontrolcp.com:1936/fortalezatv/fortalezatv/playlist.m3u8
 https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="pmIlakn3082Rrf" tvg-country="US" tvg-language="Persian" group-title="Religious",Rahe Nejat TV
 https://hls.rahenejat.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="X4cIIArb4Huvp3" tvg-country="US" tvg-language="English" group-title="Relax",RAINPORT
+https://r7ai.xyz/rainport/live.m3u8
 #EXTINF:-1 tvg-id="xRGq4FvGDTWgUJ" tvg-country="IR" tvg-language="Persian" group-title="Religious",RasoulallahTv
 https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="CEAdR8bknBDUPA" tvg-country="RU" tvg-language="Russian" group-title="Business",RBK-TV
@@ -13073,8 +12927,6 @@ https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/index.m3u
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="hiABpRG1XhgOmb" tvg-country="KR" tvg-language="Korean" group-title="Shop",Shopping NT
 https://live.shoppingntmall.com/live/10011.m3u8
-#EXTINF:-1 tvg-id="iWWi0T97H3myax" tvg-country="IN" tvg-language="Punjabi" group-title="Religious",Shree Hazur Sahibji
-https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="BJ2oxyC3nTqjWh" tvg-country="IN" tvg-language="Gujarati" group-title="Religious",Shree Sanatan TV
 https://sanatan.valamtv.in/hls/shree/bhattji.m3u8
 #EXTINF:-1 tvg-id="uvkmpLjbVNRKJD" tvg-country="IN" tvg-language="Gujarati" group-title="Religious",Shri Shyam TV
@@ -13171,9 +13023,7 @@ https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc2626
 https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
 #EXTINF:-1 tvg-id="Dl9U0IgvARdklB" tvg-country="IT" tvg-language="Italian" group-title="Religious",TeleSanDomenico
 https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="v7CKSlcO8gjGok" tvg-country="CL" tvg-language="Spanish" group-title="Religious",Televida (CL)
-https://tls-cl.cdnz.cl/televida/live/playlist.m3u8
-#EXTINF:-1 tvg-id="lDzPoC5aKtmVl6" tvg-country="DO" tvg-language="Spanish" group-title="Religious",Televida (DO)
+#EXTINF:-1 tvg-id="lDzPoC5aKtmVl6" tvg-country="DO" tvg-language="Spanish" group-title="Religious",Televida
 https://cnn.hostlagarto.com/televida/playlist.m3u8
 #EXTINF:-1 tvg-id="bBv6zB9QdJENZV" tvg-country="MZ" tvg-language="Portuguese" group-title="Education",Televisao Academica
 https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
@@ -13201,6 +13051,8 @@ https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00
 https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="x4lyf4pNwLJhfT" tvg-country="ID" tvg-language="English" group-title="Culture",The Indonesia Channel
 https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
+#EXTINF:-1 tvg-id="SqSfmV0O3IXxv0" tvg-country="TT" tvg-language="English" group-title="Religious",The Islamic Network
+https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
 #EXTINF:-1 tvg-id="OVcMIdQh1mNNYo" tvg-country="US" tvg-language="English" group-title="Lifestyle",The Jamie Oliver Channel
 https://amg01545-buzzfeedinc-jamieoliver-vizious-xqrpr.amagi.tv/playlist/amg01545-buzzfeedinc-jamieoliver-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="xyKyxXZ5btoJks" tvg-country="US" tvg-language="English" group-title="Religious",The Now Network
@@ -13313,8 +13165,6 @@ https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
 #EXTINF:-1 tvg-id="HhUtzRJjCR6lUu" tvg-country="BR" tvg-language="Portuguese" group-title="Culture",TV UFOP
 https://app.tvufop.com.br/hls/tvufop.m3u8
-#EXTINF:-1 tvg-id="g7YtvRUN199O67" tvg-country="MX" tvg-language="Spanish" group-title="Education",TV UG
-https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
 #EXTINF:-1 tvg-id="gCVJcKLK6bSl2b" tvg-country="BR" tvg-language="Portuguese" group-title="Religious",TV Universal
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="LfL7xtgZtyuyhr" tvg-country="EC" tvg-language="Spanish" group-title="Religious",TV Universal Ecuador
@@ -13377,24 +13227,10 @@ https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
 https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="yaYUxFsan9hbOE" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Actualiteitenkanaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/evenementenkanaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="6OQOS7AT6Gma3n" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Aletta Jacobszaal
-https://livestreaming.b67buv2.tweedekamer.nl/live/alettajacobszaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="5hB4P9nJujh5eA" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Enquetezaal
-https://livestreaming.b67buv2.tweedekamer.nl/live/enquetezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="PL16C9OHm1Jw0b" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Groen van Prinstererzaal
-https://livestreaming.b67buv2.tweedekamer.nl/live/groenvanprinstererzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="BJ3SYF7xMwSu2u" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Max van der Stoelzaal
-https://livestreaming.b67buv2.tweedekamer.nl/live/maxvanderstoelzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="MOoTHhVYsb8MlG" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Plenaire zaal
-https://livestreaming.b67buv2.tweedekamer.nl/live/plenairezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 tvg-id="rB1O4Lh7x5fa2y" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Suze Groenewegzaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/suzegroenewegzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="qHNjpcf1s4YBcD" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Thorbeckezaal
-https://livestreaming.b67buv2.tweedekamer.nl/live/thorbeckezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 tvg-id="9j3l55qDqhq9x4" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Troelstrazaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/troelstrazaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-id="xk5ybVwggmYe7A" tvg-country="NL" tvg-language="Dutch" group-title="Legislative",Tweede Kamer: Wttewaall van Stoetwegenzaal
-https://livestreaming.b67buv2.tweedekamer.nl/live/wttewaallvanstoetwegenzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 tvg-id="BCqlMDAwIJgW3B" tvg-country="MX" tvg-language="Spanish" group-title="Culture",UAA TV
 https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 #EXTINF:-1 tvg-id="nUffqJMbl9nOXk" tvg-country="EC" tvg-language="Spanish" group-title="Education",UCSG TV
